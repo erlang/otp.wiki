@@ -15,6 +15,7 @@ Erlang's Beam VM: contains .c and .h files such as:
 # <b>"bif.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/bif.c</b> the C implementations for builtin functions in the 'erlang' module ("doc":http://erlang.org/doc/man/erlang.html). It contains for example implementations of erlang:spawn() or erlang:link()
 # <b>"erl_bif_port.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_bif_port.c</b>, 
 # "erl_alloc.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_alloc.c ("doc":http://www.erlang.org/doc/man/erts_alloc.html)
+# <b>"erl_nif.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_nif.c</b> ("doc":http://erlang.org/doc/man/erl_nif.html) - The coolest addition to the R13B03 release, Native Implemented Functions!
 
 h3. /erts/emulator/drivers/common/ 
 
