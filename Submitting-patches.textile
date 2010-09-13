@@ -1,6 +1,6 @@
 h2. Sending the patch
 
-Send an email to <code>patches@erlang.org</code> with a reference to your github repository and name of the branch to pull from. To make it really easy for us to fetch the patch, you can include the entire git command. For example:
+Send an email to <code>erlang-patches@erlang.org</code> with a reference to your github repository and name of the branch to pull from. To make it really easy for us to fetch the patch, you can include the entire git command. For example:
 
 <pre>
 git fetch git://github.com/bjorng/otp.git my-cool-updates
