@@ -2,13 +2,11 @@ We use the following branches for Erlang/OTP.
 
 h2. master
 
-The @master@ branch is only used for releases and patches for our commercial customers. It will typically only be updated at the time of a new release.
+The @master@ branch is only used for releases. It will typically only be updated at the time of a new release.
 
-h2. Development branch (currently @ccase/r13b04_dev@)
+h2. dev
 
-Behind the scenes, we still use clearcase. The development branch follows the corresponding branch in clearcase. Only stable changes are merged to the development branch. Branches created in git are first transferred to the development branch in clearcase before it appears on the @ccase/r13bXX_dev@ branch in git, but we try to preserve as much history as possible.
-
-You can safely base branches on the development branch. It will not be rewinded. Typically, everything in the development branch will be included in the next release.
+We only merge tested changes to the @dev@ branch (and simple changes that are obviously correct). You can safely base branches on the @dev@ branch. It will not be rewinded. Typically, everything in the development branch will be included in the next release.
 
 h2. pu ('proposed updates')
 
@@ -127,3 +125,5 @@ create-topic-branches upstream/ccase/r13b04_dev..upstream/pu | grep "bg/" | sh
 h2. r14
 
 Similar to the @pu@ branch, but contains topic branches only meant for the R14A release, usually because they break backward compatibility (for instance, by removing deprecated functions).
+
+NOTE: Accepted changes for the R14A release will be found on the @dev@ branch.
