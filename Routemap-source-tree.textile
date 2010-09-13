@@ -30,9 +30,8 @@ h3. /erts/emulator/preloaded/src/
 
 h1. /lib/ 
 
-Contains the Erlang libraries. That means: lots of files written in Erlang code to implement lots of functions you use every day.
+Contains the Erlang libraries. That means: lots of files written in Erlang code to implement lots of functions you use every day. 
 
-contains lots of applications written in Erlang code
 h3. /lib/kernel/src/ 
 
 # application.erl
