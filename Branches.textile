@@ -16,7 +16,7 @@ The @pu@ branch contains everything in the development branch and merges of all 
 
 The @pu@ branch will be rebuilt frequently, so it is bad idea to base branches on it.
 
-We will send out an information email about the status of the topics on the @pu@ branch approximately twice a week.
+We will send out an information email (_What is cooking in erlang/otp_) about the status of the topics on the @pu@ branch approximately twice a week.
 
 For the examples below, we assume that you have created a remote like this:
 
@@ -26,11 +26,19 @@ git remote add upstream git://github.com/erlang/otp.git
 
 For background on this command, see "Forking a project":http://help.github.com/forking/.
 
-You can list all topics currently on the @pu@ branch like this:
+h3. What is currently included in the @pu@ branch?
+
+The easiest way to find out what is included in the @pu@branch is to look at the following web page:
+
+"Currently in the 'pu' branch":http://erlang.github.com/otp/ 
+
+Alternately, using the command line, you can use a command like this:
 
 <pre>
-git log --oneline --first-parent ccase/r13b04_dev..upstream/pu
+git log --oneline --first-parent upstream/ccase/r13b04_dev..upstream/pu
 </pre>
+
+to list all topics currently merged into the @pu@branch.
 
 The output may look like this:
 
@@ -48,13 +56,7 @@ fcd86c8 Merge branch 'egil/misc-egd' into pu
 2c2a61d Merge branch 'egil/readme-debug-emulator' into pu
 </pre>
 
-If you want to create your own local branch to follow one of the branches, say @sv/sys_get_status@ you can copy and paste the branch name and commit ID and write the following command:
-
-<pre>
-git branch sv/sys_get_status 4ca3b67^2
-</pre>
-
-Note the @^2@ at the end (it means "follow the second parent of the commit").
+h3. Building using the @pu@ branch
 
 If you just want to build using the @pu@ branch, you don't need to create a local version of it first. You can just do:
 
