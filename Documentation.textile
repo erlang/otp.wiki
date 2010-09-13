@@ -1,17 +1,15 @@
-h2{clear:both}. Environment 
+h2{clear:both}. Setting up the Environment 
 
-Set the environment up as usual:
+The environment should be set up in the usual way for building Erlang/OTP.  Set the @ERL_TOP@ environment variable:
 
-Set the @ERL_TOP@ environment variable:
-
-bc. cd otp
+bc. cd <your-otp-build-directory>
 export ERL_TOP=`pwd`
 
 Also, set a destination path for the documentation:
 
 bc. export TESTROOT=<path>
 
-The repository does not contain a generated @configure@ file, so it must be generated like this:
+The repository does not contain a generated @configure@ file.  It must be generated as follows
 
 bc. ./otp_build autoconf
 
@@ -20,7 +18,7 @@ before @configure@ can be run. When the @configure@ files have been generated, y
 bc. ./configure
 make
 
-If you are building in your own local directory, you'll need to issue the configure command as follows:
+If you are building for release into your own local directory, you'll need to issue the configure command as follows:
 
 bc. ./configure --prefix=<localdir>
 
@@ -30,7 +28,7 @@ To build the complete documentation for all applications, build it from the top:
 
 bc. make release_docs
 
-If only you want to build only the documentation for a specific application, you must build @erl_docgen@ first. Enter the @erl_docgen@ directory and generate the necessary files:
+If only you want to build the documentation only for a specific application, you must build @erl_docgen@ first. Enter the @erl_docgen@ directory and generate the necessary files:
 
 bc. cd $ERL_TOP/lib/erl_docgen
 make release_docs
