@@ -11,7 +11,21 @@ git config --global user.email you@yourdomain.example.com
 
 h2. Branching out
 
-Create a new branch starting from @ccase/r13b04_dev@ (the development branch for the next release). Each branch should contain logically related commits (for example the implementation of a single feature), not a mixed bag of random changes.
+Create a new branch starting from @ccase/r13b04_dev@ (the development branch for the next release). You can do this via the following instructions (assuming you already have a github account and you are signed in):
+
+* Browse to the <a href="http://github.com/erlang/otp">Erlang/OTP git project page</a> and hit the little 'fork' button to create your own fork of the repository (you only have to do this once).
+* After the 'hardcore forking action' has completed, checkout a copy of your new fork via 'your' clone url:
+<pre>git clone git@github.com:<username>/otp.git</pre>
+* cd into the new 'otp' directory created.
+* Create a new remote branch to hold your changes (use a descriptive name for the particular change you're making):
+<pre>git push origin origin:refs/heads/new_branch_name</pre>
+* Start tracking the new branch (this will switch you to the new branch too):
+<pre>git checkout --track -b new_feature_name origin/new_feature_name</pre>
+* Pull in all the changes from the @ccase/r13b04_dev@ into your new branch:
+<pre>git pull origin ccase/r13b04_dev</pre>
+* You're done! Make your changes, commit them according to the guidelines and then send the OTP team a fetch request.
+
+Each branch should contain logically related commits (for example the implementation of a single feature), not a mixed bag of random changes.
 
 h2. Committing the patch
 
