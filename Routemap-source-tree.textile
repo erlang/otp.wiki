@@ -18,7 +18,7 @@ Erlang's Beam VM: contains .c and .h files such as:
 
 h3. /erts/emulator/drivers/common/ 
 
-# <b>inet_drv.c</b>
+# <b>"inet_drv.c":http://github.com/erlang/otp/blob/master/erts/emulator/drivers/common/inet_drv.c</b>
 
 h3. /erts/emulator/hipe/common/
 
