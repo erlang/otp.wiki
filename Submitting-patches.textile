@@ -66,7 +66,7 @@ h2. Cooking
 
 Patches will "cook" in the @pu@ branch until they graduate or are dropped.
 
-The following may happen to a patch (one or more time):
+The following may happen to a patch (one or more times):
 
 * If a patch is not OTP-worthy, it can be replaced with a new or extended version, either by the original author or by someone else.
 
@@ -78,4 +78,4 @@ The following may happen to a patch (one or more time):
 
 h2. Graduating
 
-Usually a patch will graduate to the release branch for the next release, when it passes the criteria for OTP-worthiness. Usually the maintainer for the application in question will decide when a patch will graduate, but for larger patches and for patches on the border of breaking backward compatibility, several people in the OTP group may be involved in the decision.
+Usually a patch will graduate to the release branch for the next release, when it passes the criteria for OTP-worthiness. Usually the maintainer for the application in question will decide when a patch will graduate, but for larger patches and for patches on the borderline of breaking backward compatibility, several people in the OTP group may be involved in the decision.
