@@ -8,12 +8,11 @@ Next, set @ERL_TOP@ the environment variable:
 bc. cd otp
 export ERL_TOP=`pwd`
 
-The repository does not contain a generated @configure@ file, so it must be generated
-like this
+The repository does not contain a generated @configure@ file, so it must be generated like this
 
 bc. ./otp_build autoconf
 
-before @configure@ can be run. When the @configure@ files has been generate,
+before @configure@ can be run. When the @configure@ files has been generated,
 you can build in the usual way as described in the README file. Shortly:
 
 bc. ./configure
