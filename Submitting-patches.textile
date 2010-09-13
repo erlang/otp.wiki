@@ -35,12 +35,14 @@ Create a new branch starting from @dev@ (the development branch for the next rel
 * After the 'hardcore forking action' has completed, checkout a copy of your new fork via 'your' clone url:
 <pre>git clone git@github.com:your_username/otp.git</pre>
 * cd into the new 'otp' directory created.
+* Create a remote pointing to the OTP master repository.
+<pre>git remote add git://github.com/erlang/otp.git</pre>
 * Create a new remote branch to hold your changes (use a descriptive name for the particular change you're making):
 <pre>git push origin origin:refs/heads/new_feature_name</pre>
 * Start tracking the new branch (this will switch you to the new branch too):
 <pre>git checkout &#45;-track -b new_feature_name origin/new_feature_name</pre>
-* Pull in all the changes from the @dev@ into your new branch:
-<pre>git pull origin dev</pre>
+* Pull in all the changes from the @dev@ branch on the otp remote into your new branch:
+<pre>git pull otp dev</pre>
 * Make your changes, commit them according to the guidelines and then send the OTP team a fetch request.
 
 Each branch should contain logically related commits (for example the implementation of a single feature), not a mixed bag of random changes.
