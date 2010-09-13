@@ -1,0 +1,17 @@
+h2. Sending the patch
+
+Send an email to <code>patches@erlang.org</code> with a reference to your github repository and name of the branch to pull from. To make it really easy for us to fetch the patch, you can include the entire git command. For example:
+
+<pre>
+git fetch git://github.com/bjorng/otp.git my-cool-updates
+</pre>
+
+@my_cool_updates@ is the name of the branch.
+
+The branch may contain multiple commits, but they should be related.
+
+h2. What we will do with the patches
+
+Except for obviously correct and desirable patches, we will never merge a patch directly into our development branch for the next release.
+
+Instead we will merge all patches to the @pu@ ("proposed updates") branch, so that it can be reviewed and tested.
