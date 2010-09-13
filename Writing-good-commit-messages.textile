@@ -24,7 +24,11 @@ h2. DO
 
 h2. DON'T
 
-* Don't end the summary line with a period
+* Don't end the summary line with a period.
+
+h2. Tips
+
+* If it seems difficult to summarize what your commit does, it may be because it includes several logical changes or bug fixes, and are better split up into several commits using @git add -p@.
 
 h2. References
 
