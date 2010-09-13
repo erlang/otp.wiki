@@ -4,6 +4,6 @@ Here are some informal guidelines on what kind of patches that are likely to be 
 
 h2. Can I add an environment variable to configure some behavior or limit of the emulator?
 
-No. It is our policy not to add any new environment variables for configuring the emulator. Implement a new command line option to configure the behavior ("example of an accepted patch":http://github.com/erlang/otp/commit/489577676f14d5ee62459f9134095d982a08e430). Any command line option can be passed in the environment variable @ERL_FLAGS@.
+No. It is our policy not to add any new environment variables for configuring the emulator. Implement a new command line option to configure the behavior (see this "example of an accepted patch":http://github.com/erlang/otp/commit/489577676f14d5ee62459f9134095d982a08e430). Any command line option can be passed in the environment variable @ERL_FLAGS@.
 
 Source: Björn Gustavsson (Erlang/OTP team member)
