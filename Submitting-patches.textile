@@ -15,3 +15,5 @@ h2. What we will do with the patches
 Except for obviously correct and desirable patches, we will never merge a patch directly into our development branch for the next release.
 
 Instead we will merge all patches to the @pu@ ("proposed updates") branch, so that it can be reviewed and tested.
+
+Larger code patches, especially those with new features, should have corresponding test_SUITES and testcases.
