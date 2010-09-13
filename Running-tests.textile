@@ -1,4 +1,3 @@
-
 h2. Building
 
 Build the tests like this
@@ -59,4 +58,4 @@ There will currently be 15 or so failed test cases in the @kernel@ application.
 
 h2. Examining the results
 
-Open the file @release/test/test_server/index.html@ in a web browser. Or open @release/test/test_server/last_test.html@ when a test suite is running to examine the results so far for the currently executing test suite.
+Open the file @release/tests/test_server/index.html@ in a web browser. Or open @release/tests/test_server/last_test.html@ when a test suite is running to examine the results so far for the currently executing test suite.
