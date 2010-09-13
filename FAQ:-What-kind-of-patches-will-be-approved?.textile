@@ -7,3 +7,17 @@ h2. Can I add an environment variable to configure some behavior or limit of the
 No. It is our policy not to add any new environment variables for configuring the emulator. Implement a new command line option to configure the behavior (see this "example of an accepted patch":http://github.com/erlang/otp/commit/489577676f14d5ee62459f9134095d982a08e430). Any command line option can be passed in the environment variable @ERL_FLAGS@.
 
 Source: Björn Gustavsson (Erlang/OTP team member)
+
+h2. Can I write a patch to increase the security of the Erlang distribution?
+
+The Erlang distribution was not designed to support various levels of trust. A node that knows the shared cookie is assumed to be trusted completely. There is no way to restrict what a connected node can do to another node.
+
+We will not accept patches that add mechanisms that allows a node to restrict what other connected nodes can do, for the following reasons:
+
+* "Almost secure" is not any better than "definitely not secure". You still cannot allow untrusted nodes to connect. (To reach the level of complete security is very hard for a protocol that was not designed for that in the beginning.)
+
+* We don't want code bloat and code that makes the Erlang distribution slower even for applications that don't use the new features.
+
+If you still want to improve the security, please write an EEP first. It would probably be more fruitful to design an entire new protocol (independent of the current Erlang distribution), designed with security in mind from the ground up.
+
+Source: The Erlang/OTP Technical Board
