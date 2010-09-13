@@ -132,4 +132,4 @@ The following may happen to a patch (one or more times):
 
 h2. Graduating
 
-Usually a patch will graduate to the release branch for the next release, when it passes the criteria for OTP-worthiness. Usually the maintainer for the application in question will decide when a patch will graduate, but for larger patches and for patches on the borderline of breaking backward compatibility, several people in the OTP group may be involved in the decision.
+Usually a patch will graduate to the @dev@ branch when it passes the criteria for OTP-worthiness. Usually the maintainer for the application in question will decide when a patch will graduate, but for larger patches and for patches on the borderline of breaking backward compatibility, several people in the OTP group may be involved in the decision.
