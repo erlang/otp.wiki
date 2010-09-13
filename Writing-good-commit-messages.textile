@@ -18,7 +18,7 @@ the particular solution.
 
 h2. DO
 
-* Write the summary line and description of what you have done in the imperative mode, that is as if you were commanding someone. Write "fix", "add", "change" instead of "fixed", "add", "changed".
+* Write the summary line and description of what you have done in the imperative mode, that is as if you were commanding someone. Write "fix", "add", "change" instead of "fixed", "added", "changed".
 
 * Always leave the second line blank.
 
