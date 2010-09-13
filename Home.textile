@@ -11,7 +11,7 @@ h2{clear:both}. Getting started
 h2{clear:both}. Development
 
 * [[Branches]]
-* Code convention
+* Coding conventions
 * [[Running tests]]
 * [[Submitting patches]]
 * [[Routemap source-tree]]
