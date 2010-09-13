@@ -2,7 +2,7 @@ We use the following branches.
 
 h2. master
 
-The @master@ branch is only use for releases and patches for our commercial customers. It will typically only be updated at the time of a new release.
+The @master@ branch is only used for releases and patches for our commercial customers. It will typically only be updated at the time of a new release.
 
 h2. Development branch (currently @ccase/r13b04_dev@)
 
