@@ -46,3 +46,9 @@ make
 To run the system you have built without installing it first:
 
 bc. $ERL_TOP/bin/erl
+
+If you want to skip a certain library, do
+
+bc. touch lib/{library_name}/SKIP
+
+before configure and make.
