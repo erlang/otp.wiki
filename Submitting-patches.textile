@@ -4,6 +4,8 @@ The recommended way of sending patches is described on this page. Basically, you
 
 If you follow the instructions, you should receive a response within one workday.
 
+By following the instructions, you will help to minimize the time Erlang/OTP team spends doing unproductive work, and that will ultimately be of benefit for all users of Erlang/OTP.
+
 h3. What will happen with patches sent as attachments?
 
 If you send us a patch in other ways than described on this page, it will mean more work for us and we cannot guarantee anything. It is up to the maintainer for that part of OTP to decide whether (s)he will pick up the patch.
