@@ -7,6 +7,7 @@ Do you have questions or want to discuss Erlang issues you can subscribe to Erla
 h2{clear:both}. Getting started
 
 * [[Installation]]
+* [[Documentation]]
 
 h2{clear:both}. Development
 
