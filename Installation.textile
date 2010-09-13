@@ -1,0 +1,27 @@
+
+h2{clear:both}. Cloning
+
+Here are the basic steps to build Erlang/OTP in the Git repository.
+Start by cloning:
+
+bc. git clone git://github.com/erlang/otp.git
+
+h2{clear:both}. Building
+
+Next, set @ERL_TOP@ the environment variable:
+
+bc. cd otp
+export ERL_TOP=`pwd`
+
+The repository does not contain a generated @configure@ file, so it must be generated like this:
+
+bc. ./otp_build autoconf
+
+before @configure@ can be run. When the @configure@ files has been generated, you can build in the usual way as described in the README file. Shortly:
+
+bc. ./configure
+make
+
+To run the system you have built without installing it first:
+
+bc. $ERL_TOP/bin/erl
