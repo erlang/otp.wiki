@@ -83,7 +83,7 @@ To create a local branch for a topic that is included in the @pu@ branch, you ca
 Assuming that you have defined a remote named @upstream@ that points to the @erlang/otp@ repository, you use it like this:
 
 <pre>
-create-topic-branches upstream/ccase/r13b04_dev..upstream/pu
+create-topic-branches upstream/dev..upstream/pu
 </pre>
 
 The output will look like:
@@ -113,13 +113,13 @@ To create only the local branch you are interested, copy and paste the command f
 You can also pipe the output of @create-topic-branches@ to @sh@ if you would want to create all topic branches:
 
 <pre>
-create-topic-branches upstream/ccase/r13b04_dev..upstream/pu | sh
+create-topic-branches upstream/dev..upstream/pu | sh
 </pre>
 
 or you could run the command through @grep@ before invoking the shell. For example:
 
 <pre>
-create-topic-branches upstream/ccase/r13b04_dev..upstream/pu | grep "bg/" | sh
+create-topic-branches upstream/dev..upstream/pu | grep "bg/" | sh
 </pre>
 
 h2. r14
