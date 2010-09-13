@@ -1,6 +1,6 @@
 Here are some informal guidelines on what kind of patches that are likely to be accepted or rejected, based on policies and/or the history of rejection/acceptance in the past.
 
-*Non-Erlang/OTP team members*: Feel free to add items to this page, as long as you cite a reference to an email written by an Erlang/OTP team member. We (Erlang/OTP) may edit the item if we feel that you have quoted us out or context, or if a policy has been changed since the email was written.
+*Non-Erlang/OTP team members*: Feel free to add items to this page, as long as you cite a reference to an email written by an Erlang/OTP team member. We (Erlang/OTP) may edit the item if we feel that you have quoted us out of context, or if a policy has been changed since the email was written.
 
 h2. Can I add an environment variable to configure some behavior or limit of the emulator?
 
