@@ -17,7 +17,7 @@ h2. Committing the patch
 
 * Check for unnecessary whitespace before committing with @git diff --check@.
 
-h2. Make a patch OTP-worthy
+h2. Making a patch OTP-worthy
 
 The following steps are not necessary if you only want feedback on a proposed change, but are ultimately necessary if you want it to be included in OTP.
 
@@ -29,6 +29,10 @@ The following steps are not necessary if you only want feedback on a proposed ch
 
 * Make sure that existing test cases don't fail.
 
+* Make sure that the patch builds and works on all major platforms (many patches we receive works on Linux but not on Windows).
+
+* Make sure that the patch does not break backward compatibility. In general, we only break backward compatibility in major releases and only for a very good reason and usually after first deprecating the feature one or two releases beforehand.
+
 h2. Sending the patch
 
 Send an email to <code>erlang-patches@erlang.org</code> with a reference to your github repository and name of the branch to pull from. To make it really easy for us to fetch the patch, you can include the entire git command. For example:
@@ -39,8 +43,15 @@ git fetch git://github.com/bjorng/otp.git my-cool-updates
 
 @my-cool-updates@ is the name of the branch.
 
-h2. What we will do with the patches
+h2. What we will do with your patch
 
-Except for obviously correct and desirable patches, we will never merge a patch directly into our development branch for the next release.
+* If there are simple things that will need to be fixed (for example, providing more information in the commit message instead of in the email), we may ask you to do that.
 
-Instead we will merge all patches to the @pu@ ("proposed updates") branch, so that it can be reviewed and tested.
+* Otherwise, if your patch is not obviously wrong or inappropriate, we will merge it to the @pu@ ("proposed updates") branch, even if it lacks test cases and/or documentation (i.e. it need not be OTP-worthy).
+
+* Otherwise, if it is obviously wrong or inappropriate, we will tell you so. Reasons for immediate rejections include (but are not limited to):
+  ** Blatant break of backward compatibility.
+  ** Obviously unsafe coding practices or highly non-portable code.
+  ** Mixing of many difference changes and/or unnecessary re-indentation of code that is not changed. We will ask you to separate the changes into separate commits and/or branches and not change indentation of unchanged code.
+
+You should normally receive one the above responses within a workday.
