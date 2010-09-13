@@ -11,7 +11,7 @@ git config --global user.email you@yourdomain.example.com
 
 h2. Branching out
 
-Create a new branch starting from @ccase/r13b04_dev@ (the development branch for the next release). You can do this via the following instructions (assuming you already have a github account and you are signed in):
+Create a new branch starting from @dev@ (the development branch for the next release). You can do this via the following instructions (assuming you already have a github account and you are signed in):
 
 * Browse to the <a href="http://github.com/erlang/otp">Erlang/OTP git project page</a> and hit the little 'fork' button to create your own fork of the repository (you only have to do this once).
 * After the 'hardcore forking action' has completed, checkout a copy of your new fork via 'your' clone url:
@@ -21,8 +21,8 @@ Create a new branch starting from @ccase/r13b04_dev@ (the development branch for
 <pre>git push origin origin:refs/heads/new_feature_name</pre>
 * Start tracking the new branch (this will switch you to the new branch too):
 <pre>git checkout &#45;-track -b new_feature_name origin/new_feature_name</pre>
-* Pull in all the changes from the @ccase/r13b04_dev@ into your new branch:
-<pre>git pull origin ccase/r13b04_dev</pre>
+* Pull in all the changes from the @dev@ into your new branch:
+<pre>git pull origin dev</pre>
 * Make your changes, commit them according to the guidelines and then send the OTP team a fetch request.
 
 Each branch should contain logically related commits (for example the implementation of a single feature), not a mixed bag of random changes.
@@ -35,7 +35,7 @@ h2. Committing the patch
 
 * To make it possible to use the powerful @git bisect@ command, make sure that each commit can be compiled and that it works.
 
-* Use the imperative mode in the commit message when describing what you have done: use "change", "add", "fix", not "changed", "added", "fixed". Use the present tense to describe the current implementation: "feature X __has__ an enormous potential for improvements" rather than "feature X __had__ an enormous potential..." (While this writing style may seem awkward to begin with, you'll find that it is actually easier to read and write.)
+* Use the imperative mode in the commit message when describing what you have done: use "change", "add", "fix", not "changed", "added", "fixed". (While this writing style may seem awkward to begin with, you'll find that it is actually easier to read and write.)
   ** The first line of the commit message should describe concisely what the commit does. Leave out the full stop. (This line will be visible in @gitk@ or in @git log --oneline@, so it should be understandable by itself.)
   ** The second line in the commit message should be blank.
   ** The body of the commit message should primarily answer the question __why?__ rather than __how?__. That is, the most important is why the change was made, what bug it corrected or why anyone would want to use the new feature it implements. (Imagine yourself five years in the future trying try to figure why anyone would ever want this feature...) Technical details can also be useful, especially why one design was chosen rather than another design (again, imagine yourself investigating a bug and wondering why would anyone chose this way to implement this feature...).
