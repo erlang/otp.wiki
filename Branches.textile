@@ -33,10 +33,10 @@ The easiest way to find out what is included in the @pu@branch is to look at the
 Alternately, using the command line, you can use a command like this:
 
 <pre>
-git log --oneline --first-parent upstream/ccase/r13b04_dev..upstream/pu
+git log --oneline --first-parent upstream/dev..upstream/pu
 </pre>
 
-to list all topics currently merged into the @pu@branch.
+to list all topics currently merged into the @pu@ branch.
 
 The output may look like this:
 
