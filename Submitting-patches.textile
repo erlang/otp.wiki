@@ -1,3 +1,7 @@
+h1. Closed for the holidays!
+
+**You may send in patches as usual, but it is unlikely that anyone in the Erlang/OTP team will look at them before January 7, 2010.**
+
 h2. Setting up user information
 
 Please set up consistent user information before starting with your real name and working
