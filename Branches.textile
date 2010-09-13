@@ -123,3 +123,7 @@ or you could run the command through @grep@ before invoking the shell. For examp
 <pre>
 create-topic-branches upstream/ccase/r13b04_dev..upstream/pu | grep "bg/" | sh
 </pre>
+
+h2. r14
+
+Similar to the @pu@ branch, but contains topic branches only meant for the R14A release, usually because they break backward compatibility (for instance, by removing deprecated functions).
