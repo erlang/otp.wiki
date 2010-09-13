@@ -35,11 +35,7 @@ h2. Committing the patch
 
 * To make it possible to use the powerful @git bisect@ command, make sure that each commit can be compiled and that it works.
 
-* Use the imperative mode in the commit message when describing what you have done: use "change", "add", "fix", not "changed", "added", "fixed". (While this writing style may seem awkward to begin with, you'll find that it is actually easier to read and write.)
-  ** The first line of the commit message should describe concisely what the commit does. Leave out the full stop. (This line will be visible in @gitk@ or in @git log --oneline@, so it should be understandable by itself.)
-  ** The second line in the commit message should be blank.
-  ** The body of the commit message should primarily answer the question __why?__ rather than __how?__. That is, the most important is why the change was made, what bug it corrected or why anyone would want to use the new feature it implements. (Imagine yourself five years in the future trying try to figure why anyone would ever want this feature...) Technical details can also be useful, especially why one design was chosen rather than another design (again, imagine yourself investigating a bug and wondering why would anyone chose this way to implement this feature...).
-  ** Line break the commit message to lines no longer than approximately 70 characters (otherwise they are difficult to read in @gitk@).
+* Follow the guidelines for [[Writing good commit messages]].
 
 * Do not commit commented-out code or files that are no longer needed.
 
@@ -69,7 +65,7 @@ The following steps are not necessary if you only want feedback on a proposed ch
 
 h2. Sending the patch
 
-Send an email to <code>erlang-patches@erlang.org</code> with a reference to your github repository and name of the branch to pull from. To make it really easy for us to fetch the patch, you can include the entire git command. For example:
+Send an email to <code>erlang-patches@erlang.org</code> with a reference to your github repository and name of the branch to pull from. To make it really easy for us to fetch the patch, please include the entire git command. For example:
 
 <pre>
 git fetch git://github.com/bjorng/otp.git my-cool-updates
@@ -81,7 +77,7 @@ h2. Receiving your patch
 
 When we receive your patch, we will do one of the following (typically within a workday):
 
-* If there are simple things that will need to be fixed (for example, providing more information in the commit message instead of in the email), we may ask you to do that.
+* If there are simple things that will need to be fixed (for example, providing more information in the commit message instead of in the email), we will ask you to do that.
 
 * Otherwise, if your patch is not obviously wrong or inappropriate, we will merge it to the @pu@ ("proposed updates") branch, even if it lacks test cases and/or documentation (i.e. it need not be OTP-worthy).
 
