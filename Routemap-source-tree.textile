@@ -1,17 +1,18 @@
 Erlang OTP is a complex system. It can be a bit hard to find out where to look if you want to know the details of some implementation. This page is a simple routemap to the interesting parts of the Erlang OTP source code. With 'interesting' I mean for users who are interested in the internal workings of Erlang for example for performance reasons and networking.
 
-h1. /erts/ ERTS
+h1. /erts/ 
 
-Erlang Run-Time System Application.This tree includes the virtual machine, the garbage collector, and the port mapper daemon. 
+Erlang Run-Time System Application.This tree includes the virtual machine, the garbage collector, and the port mapper daemon. The "documentation about ERTS":http://erlang.org/doc/apps/erts/index.html shows that erl_driver, erl_nif, zlib, epmd, erl and erlang all belong to this basic application.
 
 h3. /erts/emulator/beam/
 
 Erlang's Beam VM: contains .c and .h files such as: 
 # "erl_process.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_process.c, 
 # "beam_emu.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/beam_emu.c, 
-# "erl_driver.h":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_driver.h, 
+# "binary.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/binary.c, The implementation of Erlang binaries. 
+# "erl_driver.h":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_driver.h, Erlang drivers header, much more information in the "documentation about drivers":http://erlang.org/doc/apps/erts/driver.html
 # "io.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/io.c, 
-# <b>"bif.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/bif.c</b>
+# <b>"bif.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/bif.c</b> the C implementations for builtin functions in the 'erlang' module ("doc":http://erlang.org/doc/man/erlang.html). It contains for example implementations of erlang:spawn() or erlang:link()
 # <b>"erl_bif_port.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_bif_port.c</b>, 
 # "erl_alloc.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_alloc.c ("doc":http://www.erlang.org/doc/man/erts_alloc.html)
 
