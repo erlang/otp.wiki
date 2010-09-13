@@ -1,4 +1,4 @@
-We use the following branches.
+We use the following branches for Erlang/OTP.
 
 h2. master
 
@@ -47,3 +47,21 @@ git branch sv/sys_get_status 4ca3b67^2
 </pre>
 
 Note the @^2@ at the end (it means "follow the second parent of the commit").
+
+If you just want to build using the @pu@ branch, you don't need to create a local version of it first. You can just do:
+
+<pre>
+git checkout origin/pu
+</pre>
+
+and build as usual. If you do create a local branch, note that you will get merge conflicts if you try to update it using @git pull@. Instead, either do
+
+<pre>
+git branch -f pu origin/pu
+</pre>
+
+if the current branch is not @pu@ or if the current branch is @pu@:
+
+<pre>
+git reset --hard origin/pu
+</pre>
