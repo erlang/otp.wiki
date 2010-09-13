@@ -1,8 +1,8 @@
 h2{clear:both}. Environment 
 
-Setup the environment just like it was done previously.
+Set the environment up as usual:
 
-Set @ERL_TOP@ the environment variable:
+Set the @ERL_TOP@ environment variable:
 
 bc. cd otp
 export ERL_TOP=`pwd`
@@ -15,25 +15,27 @@ The repository does not contain a generated @configure@ file, so it must be gene
 
 bc. ./otp_build autoconf
 
-before @configure@ can be run. When the @configure@ files has been generated, you can build in the usual way as described in the README file. Shortly:
+before @configure@ can be run. When the @configure@ files have been generated, you can build in the usual way as described in the README file. Briefly:
 
 bc. ./configure
 make
 
-h2{clear:both}. Build documentation 
+If you are building in your own local directory, you might want to supply a "--prefix=<localdir>" argument for ./configure.
 
-To build the complete documentation for all applications. Build it from the top.
+h2{clear:both}. Build the documentation 
+
+To build the complete documentation for all applications, build it from the top:
 
 bc. make release_docs
 
-If only a specific application documentation needs to be built @erl_docgen@ needs to be built also. Enter the @erl_docgen@ directory and release the necessary files.
+If only you want to build only the documentation for a specific application, you must build @erl_docgen@ first. Enter the @erl_docgen@ directory and generate the necessary files:
 
 bc. cd $ERL_TOP/lib/erl_docgen
 make release_docs
 
-Then enter the application directory and build its documentation.
+Then enter the directory for the specific application directory, and build its documentation:
 
 bc. cd $ERL_TOP/lib/<application>
 make release_docs
 
-This will generate man-pages, html-pages and a pdf-file for the application.
+This will generate the application's documentation in three formats: UNIX-style man-page format, HTML, and PDF for the corresponding chapter in the Erlang/OTP Reference manual.
