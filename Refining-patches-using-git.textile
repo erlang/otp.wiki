@@ -24,3 +24,18 @@ Interactive rebase allow you to clean up your commit history by:
 
 See "interactive mode":http://www.kernel.org/pub/software/scm/git/docs/git-rebase.html#_interactive_mode for details.
 
+h3. Pushing an amended or rebased branch
+
+By default, @git push@ will refuse to push a branch that have been amended or rebased, because in general rewriting history will cause problems for anyone that has fetched the original version of the branch and you will lose the previous history of the branch.
+
+When refining patches, however, rewriting history is fine. No one is supposed to base any work on a topic branch before it has been merged to the development branch. To force @git push@ to push anyway, use the @-f@ option:
+
+<pre>
+git push -f origin my-topic-branch
+</pre>
+
+or put a @+@ sign before the name of the branch:
+
+<pre>
+git push origin +my-topic-branch
+</pre>
