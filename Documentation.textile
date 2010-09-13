@@ -22,7 +22,7 @@ make
 
 h2{clear:both}. Build documentation 
 
-To build the complete documentation for all applications. Built it from the top.
+To build the complete documentation for all applications. Build it from the top.
 
 bc. make release_docs
 
