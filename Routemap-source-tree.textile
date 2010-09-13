@@ -2,7 +2,7 @@ Erlang OTP is a complex system. It can be a bit hard to find out where to look i
 
 # erts - Erlang Run-Time System Application.This tree includes the virtual machine, the garbage collector, and the port mapper daemon. 
 ## emulator
-### beam - Erlang's Beam VM: contains .c and .h files such as: erl_process.c, beam_emu.c, erl_driver.h, io.c, <b>bif.c</b> and <b>"erl_bif_port.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_bif_port.c</b>, "erl_alloc.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_alloc.c ("doc":http://www.erlang.org/doc/man/erts_alloc.html)
+### beam - Erlang's Beam VM: contains .c and .h files such as: "erl_process.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_process.c, "beam_emu.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/beam_emu.c, "erl_driver.h":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_driver.h, io.c, <b>"bif.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/bif.c</b> and <b>"erl_bif_port.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_bif_port.c</b>, "erl_alloc.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_alloc.c ("doc":http://www.erlang.org/doc/man/erts_alloc.html)
 ### drivers/common/ - <b>inet_drv.c</b>
 ### hipe - Erlang's native code compiler. Interaction between Beam and Native code
 ## epmd - Erlang Port Mapper Daemon
