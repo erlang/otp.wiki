@@ -13,7 +13,7 @@ h2. Committing the patch
   ** The second line in the commit message should be blank.
   ** The body of the commit message should primarily answer the question __why?__ rather than __how?__. That is, the most important is why the change was made, what bug it corrected or why anyone would want to use the new feature it implements. (Imagine yourself five years in the future trying try to figure why anyone would ever want this feature...) Technical details can also be useful, especially why one design was chosen rather than another design (again, imagine yourself investigating a bug and wondering why would anyone chose this way to implement this feature...).
 
-* Do not check in out-commented code or files that are no longer needed.
+* Do not commit out-commented code or files that are no longer needed.
 
 * Check for unnecessary whitespace before committing with @git diff --check@.
 
@@ -23,7 +23,7 @@ The following steps are not necessary if you only want feedback on a proposed ch
 
 * If you are fixing a bug, write a test case *before* fixing the bug (so that you'll know that the test case catches the bug). For applications without a test suite in the git repository, it would be appreciated if you provide a small code sample in the commit message or email a module that will provoke the failure.
 
-* If are implementing a new feature, also write a new test case and/or test_SUITES.
+* If are implementing a new feature, also write a new test case and/or test_SUITES. (Note: The primary reason for writing test cases is not to prove that the new feature works correctly, but to make sure that it will be noticed if future changes -- perhaps to code that seems unrelated -- break the feature.)
 
 * If you are implementing a new feature, also update the documentation to describe the feature.
 
