@@ -22,7 +22,7 @@ h2. DO
 
 * Always leave the second line blank.
 
-* Line break the commit message.
+* Line break the commit message (to make the commit message readable without having to scroll horizontally in @gitk@).
 
 h2. DON'T
 
