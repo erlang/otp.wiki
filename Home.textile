@@ -14,6 +14,7 @@ h2{clear:both}. Development
 * Coding conventions
 * [[Running tests]]
 * [[Submitting patches]]
+* [[Refining patches using git]]
 * [[Routemap source-tree]]
 
 h2{clear:both}. Miscellaneous
