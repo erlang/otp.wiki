@@ -1,15 +1,53 @@
 Erlang OTP is a complex system. It can be a bit hard to find out where to look if you want to know the details of some implementation. This page is a simple routemap to the interesting parts of the Erlang OTP source code. With 'interesting' I mean for users who are interested in the internal workings of Erlang for example for performance reasons and networking.
 
-# erts - Erlang Run-Time System Application.This tree includes the virtual machine, the garbage collector, and the port mapper daemon. 
-## emulator
-### beam - Erlang's Beam VM: contains .c and .h files such as: "erl_process.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_process.c, "beam_emu.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/beam_emu.c, "erl_driver.h":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_driver.h, "io.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/io.c, <b>"bif.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/bif.c</b> and <b>"erl_bif_port.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_bif_port.c</b>, "erl_alloc.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_alloc.c ("doc":http://www.erlang.org/doc/man/erts_alloc.html)
-### drivers/common/ - <b>inet_drv.c</b>
-### hipe - Erlang's native code compiler. Interaction between Beam and Native code
-## epmd - Erlang Port Mapper Daemon
-## preloaded/src/ - <b>prim_inet.erl</b>
-# lib - contains lots of applications written in Erlang code
-## kernel/src/ - application.erl, gen_tcp.erl, heart.erl, inet.erl
-## stdlib/src/ - array.erl, dict.erl, ets.erl, gen_server.erl io.erl, timer.erl, unicode.erl and lots more
+h1. /erts/ ERTS
+
+Erlang Run-Time System Application.This tree includes the virtual machine, the garbage collector, and the port mapper daemon. 
+
+h3. /erts/emulator/beam/
+
+Erlang's Beam VM: contains .c and .h files such as: 
+# "erl_process.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_process.c, 
+# "beam_emu.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/beam_emu.c, 
+# "erl_driver.h":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_driver.h, 
+# "io.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/io.c, 
+# <b>"bif.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/bif.c</b>
+# <b>"erl_bif_port.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_bif_port.c</b>, 
+# "erl_alloc.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_alloc.c ("doc":http://www.erlang.org/doc/man/erts_alloc.html)
+
+h3. /erts/emulator/drivers/common/ 
+
+# <b>inet_drv.c</b>
+
+h3. /erts/emulator/hipe/common/
+
+Erlang's native code compiler. Interaction between Beam and Native code
+
+h3. /erts/emulator/preloaded/src/ 
+
+# <b>prim_inet.erl</b>
+
+h1. /lib/ 
+
+Contains the Erlang libraries. That means: lots of files written in Erlang code to implement lots of functions you use every day.
+
+contains lots of applications written in Erlang code
+h3. /lib/kernel/src/ 
+
+# application.erl
+# gen_tcp.erl
+# heart.erl
+# inet.erl
+
+h3. /lib/stdlib/src/ 
+
+# array.erl, 
+# dict.erl, 
+# ets.erl, 
+# gen_server.erl 
+# io.erl, 
+# timer.erl, 
+# unicode.erl 
 
 
 Note: feel free to edit and point out more interesting parts of the source code.
