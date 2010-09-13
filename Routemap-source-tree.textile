@@ -10,7 +10,7 @@ Erlang's Beam VM: contains .c and .h files such as:
 # "erl_process.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_process.c, 
 # "beam_emu.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/beam_emu.c, 
 # "binary.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/binary.c, The implementation of Erlang binaries ("doc":http://www.erlang.org/doc/efficiency_guide/binaryhandling.html)
-# "erl_driver.h":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_driver.h, Erlang drivers header, much more information in the "documentation about drivers":http://erlang.org/doc/apps/erts/driver.html
+# "erl_driver.h":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_driver.h, Erlang drivers header, much more information in the "docs":http://erlang.org/doc/apps/erts/driver.html
 # "io.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/io.c, 
 # <b>"bif.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/bif.c</b> the C implementations for builtin functions in the 'erlang' module ("doc":http://erlang.org/doc/man/erlang.html). It contains for example implementations of erlang:spawn() or erlang:link()
 # <b>"erl_bif_port.c":http://github.com/erlang/otp/blob/master/erts/emulator/beam/erl_bif_port.c</b>, 
