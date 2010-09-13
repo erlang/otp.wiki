@@ -1,3 +1,11 @@
+!{margin: 0px 10px 10px 10px; float: left;}http://www.erlang.org/images/erlang-logo.png!
+
+Please visit <a href="http://www.erlang.org/">www.erlang.org</a> for documentation and other information regarding Erlang/OTP. 
+
+Do you have questions or want to discuss Erlang issues you can subscribe to Erlang/OTP's mailing lists. You can find the information on how to subscribe on our <a href="http://www.erlang.org/faq.html">FAQ</a>
+
+h2{clear:both}. Cloning and Building Erlang/OTP
+
 Here are the basic steps to build Erlang/OTP in the Git repository.
 Start by cloning:
 
