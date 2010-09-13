@@ -20,13 +20,10 @@ h3. /erts/emulator/drivers/common/
 
 # <b>"inet_drv.c":http://github.com/erlang/otp/blob/master/erts/emulator/drivers/common/inet_drv.c</b>
 
-h3. /erts/emulator/hipe/common/
+h3. /erts/emulator/hipe/
 
 Erlang's native code compiler. Interaction between Beam and Native code
 
-h3. /erts/emulator/preloaded/src/ 
-
-# <b>prim_inet.erl</b>
 
 h1. /lib/ 
 
