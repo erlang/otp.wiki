@@ -11,7 +11,7 @@ h2. Running
 To run the test first do:
 
 <pre>
-cd release/test/test_server
+cd release/tests/test_server
 </pre>
 
 and then start Erlang:
