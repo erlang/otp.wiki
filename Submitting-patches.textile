@@ -70,7 +70,7 @@ The following may happen to a patch (one or more times):
 
 * If a patch is not OTP-worthy, it can be replaced with a new or extended version, either by the original author or by someone else.
 
-* If build problems are found one some platform (or there are many failing test cases) not found before it was been included in @pu@, it may be removed from @pu@ until the problems have been fixed.
+* If build problems are found on some platform (or there are many failing test cases) not found before it was been included in @pu@, it may be removed from @pu@ until the problems have been fixed.
 
 * Anyone can criticize, suggest improvements, or report that a patch breaks existing applications. If the serious problems remain, and no good way of fixing them can be found, the patch may be dropped.
 
