@@ -27,6 +27,8 @@ Create a new branch starting from @ccase/r13b04_dev@ (the development branch for
 
 Each branch should contain logically related commits (for example the implementation of a single feature), not a mixed bag of random changes.
 
+See <a href="http://help.github.com/forking/">forking tips on GitHub</a>, for managing the OTP team branches as the upstreams.
+
 h2. Committing the patch
 
 * Make separate commits for separate changes. If you cannot describe what the commit does in one sentence, it is probably a mix of logically separate changes and should be separated into several commits.
