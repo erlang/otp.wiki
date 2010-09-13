@@ -1,3 +1,19 @@
+h2. Introduction
+
+The recommended way of sending patches is described on this page. Basically, you push your changes to a git repository and send us an email with a reference to your public git repository and branch.
+
+If you follow the instructions, you should receive a response within one workday.
+
+h3. What will happen with patches sent as attachments?
+
+If you send us a patch in other ways than described on this page, it will mean more work for us and we cannot guarantee anything. It is up to the maintainer for that part of OTP that will decide whether (s)he will pick up the patch.
+
+That said, if your patch fixes a severe bug (for example, bugs that are likely to hit many users and cause the system not to start, corrupt data, or cause a crash), we will take care of it anyway. (We never apply patches without verification, so "take care of" may mean that we will correct the bug in a way that we'll find better.)
+
+h3. What about pull requests?
+
+We prefer emails, so that the discussion about patches will get archived so that other people can learn from them.
+
 h2. Setting up user information
 
 Please set up consistent user information before starting with your real name and working
