@@ -36,7 +36,7 @@ Create a new branch starting from @dev@ (the development branch for the next rel
 <pre>git clone git@github.com:your_username/otp.git</pre>
 * cd into the new 'otp' directory created.
 * Create a remote pointing to the OTP master repository.
-<pre>git remote add git://github.com/erlang/otp.git</pre>
+<pre>git remote add upstream git://github.com/erlang/otp.git</pre>
 * Create a new remote branch to hold your changes (use a descriptive name for the particular change you're making):
 <pre>git push origin origin:refs/heads/new_feature_name</pre>
 * Start tracking the new branch (this will switch you to the new branch too):
