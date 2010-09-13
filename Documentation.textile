@@ -22,7 +22,7 @@ If you are building for release into your own local directory, you'll need to is
 
 bc. ./configure --prefix=<localdir>
 
-h2{clear:both}. Build the documentation 
+h2{clear:both}. Building the documentation 
 
 To build the complete documentation for all applications, build it from the top:
 
