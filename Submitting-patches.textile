@@ -1,3 +1,34 @@
+h2. Branching out
+
+Create a new branch starting from @ccase/r13b04_dev@ (the development branch for the next release). Each branch should contain logically related commits (for example the implementation of a single feature), not a mixed bag of random changes.
+
+h2. Committing the patch
+
+* Make separate commits for separate changes. If you cannot describe what the commit does in one sentence, it is probably a mix of logically separate changes and should be separated into several commits.
+
+* To make it possible to use the powerful @git bisect@ command, make sure that each commit can be compiled and that it works.
+
+* Use the imperative mode in the commit message when describing what you have done: use "change", "add", "fix", not "changed", "added", "fixed". Use the present tense to describe the current implementation: "feature X __has__ an enormous potential for improvements" rather than "feature X __had__ an enormous potential..." (While this writing style may seem awkward to begin with, you'll find that it is actually easier to read and write.)
+  ** The first line of the commit message should describe concisely what the commit does. Leave out the full stop. (This line will be visible in     @gitk@ or in @git log --oneline@, so it should be understandable by itself.
+  ** The second line in the commit message should be blank.
+  ** The body of the commit message should primarily answer the question __why?__ rather than __how?__. That is, the most important is why the change was made, what bug it corrected or why anyone would want to use the new feature it implements. (Imagine yourself five years in the future trying try to figure why anyone would ever want this feature...) Technical details can also be useful, especially why one design was chosen rather than another design (again, imagine yourself investigating a bug and wondering why would anyone chose this way to implement this feature...).
+
+* Do not check in out-commented code or files that are no longer needed.
+
+* Check for unnecessary whitespace before committing with @git diff --check@.
+
+h2. Make a patch OTP-worthy
+
+The following steps are not necessary if you only want feedback on a proposed change, but are ultimately necessary if you want it to be included in OTP.
+
+* If you are fixing a bug, write a test case *before* fixing the bug (so that you'll know that the test case catches the bug). For applications without a test suite in the git repository, it would be appreciated if you provide a small code sample in the commit message or email a module that will provoke the failure.
+
+* If are implementing a new feature, also write a new test case and/or test_SUITES.
+
+* If you are implementing a new feature, also update the documentation to describe the feature.
+
+* Make sure that existing test cases don't fail.
+
 h2. Sending the patch
 
 Send an email to <code>erlang-patches@erlang.org</code> with a reference to your github repository and name of the branch to pull from. To make it really easy for us to fetch the patch, you can include the entire git command. For example:
@@ -8,12 +39,8 @@ git fetch git://github.com/bjorng/otp.git my-cool-updates
 
 @my-cool-updates@ is the name of the branch.
 
-The branch may contain multiple commits, but they should be related.
-
 h2. What we will do with the patches
 
 Except for obviously correct and desirable patches, we will never merge a patch directly into our development branch for the next release.
 
 Instead we will merge all patches to the @pu@ ("proposed updates") branch, so that it can be reviewed and tested.
-
-Larger code patches, especially those with new features, should have corresponding test_SUITES and testcases.
