@@ -26,7 +26,7 @@ For background on this command, see "Forking a project":http://help.github.com/f
 
 h3. What is currently included in the @pu@ branch?
 
-The easiest way to find out what is included in the @pu@branch is to look at the following web page:
+The easiest way to find out what is included in the @pu@ branch is to look at the following web page:
 
 "Currently in the 'pu' branch":http://erlang.github.com/otp/ 
 
