@@ -10,3 +10,6 @@ Erlang OTP is a complex system. It can be a bit hard to find out where to look i
 # lib - contains lots of applications written in Erlang code
 ## kernel/src/ - application.erl, gen_tcp.erl, heart.erl, inet.erl
 ## stdlib/src/ - array.erl, dict.erl, ets.erl, gen_server.erl io.erl, timer.erl, unicode.erl and lots more
+
+
+Note: feel free to edit and point out more interesting parts of the source code.
