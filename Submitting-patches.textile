@@ -23,7 +23,7 @@ h2. Committing the patch
   ** The first line of the commit message should describe concisely what the commit does. Leave out the full stop. (This line will be visible in @gitk@ or in @git log --oneline@, so it should be understandable by itself.)
   ** The second line in the commit message should be blank.
   ** The body of the commit message should primarily answer the question __why?__ rather than __how?__. That is, the most important is why the change was made, what bug it corrected or why anyone would want to use the new feature it implements. (Imagine yourself five years in the future trying try to figure why anyone would ever want this feature...) Technical details can also be useful, especially why one design was chosen rather than another design (again, imagine yourself investigating a bug and wondering why would anyone chose this way to implement this feature...).
-  ** Line break the commit comment to lines no longer than approximately 70 characters (otherwise they are difficult to read in @gitk@).
+  ** Line break the commit message to lines no longer than approximately 70 characters (otherwise they are difficult to read in @gitk@).
 
 * Do not commit out-commented code or files that are no longer needed.
 
