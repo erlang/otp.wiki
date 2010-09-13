@@ -12,7 +12,7 @@ You can safely base branches on the development branch. It will not be rewinded.
 
 h2. pu ('proposed updates')
 
-The @pu@ branch contains everything in the development branch and merges of all topic branches that have not yet graduated to the development branch.
+The @pu@ branch contains everything in the development branch and merges of all topic branches that have not yet graduated to the development branch. There is a web page with an overview of what is currently included: "Currently in the 'pu' branch":http://erlang.github.com/otp/.
 
 The @pu@ branch will be rebuilt frequently, so it is bad idea to base branches on it.
 
