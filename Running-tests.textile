@@ -1,0 +1,55 @@
+h2. Building
+
+Build the tests like this
+
+<pre>
+make release_tests
+</pre>
+
+h2. Running
+
+To run the test first do:
+
+<pre>
+cd release/test/test_server
+</pre>
+
+and then start Erlang:
+
+<pre>
+$ERL_TOP/bin/erl
+</pre>
+
+Install the <code>ts</code> framework
+
+<pre>
+ts:install().
+</pre>
+
+To run all test suites do
+
+<pre>
+ts:run().
+</pre>
+
+Note that running all tests will require several hours, so you may want to run the test cases for a single application
+
+<pre>
+ts:run(Application, [batch]).
+</pre>
+
+or even part of the test suite for an application, for example
+
+<pre>
+ts:run(emulator, bs, [batch]).
+</pre>
+
+to run all test suite modules starting with @bs@ (i.e. all modules that test the bit syntax).
+
+Run @ts:help()@ to show some help.
+
+There will currently be 15 or so failed test cases in the @kernel@ application.
+
+h2. Examining the results
+
+Open the file @release/test/test_server/index.html@ in a web browser. Or open @release/test/test_server/last_test.html@ when a test suite is running to examine the results so far for the currently executing test suite.
