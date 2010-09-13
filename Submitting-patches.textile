@@ -6,7 +6,7 @@ Send an email to <code>patches@erlang.org</code> with a reference to your github
 git fetch git://github.com/bjorng/otp.git my-cool-updates
 </pre>
 
-@my_cool_updates@ is the name of the branch.
+@my-cool-updates@ is the name of the branch.
 
 The branch may contain multiple commits, but they should be related.
 
