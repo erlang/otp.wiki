@@ -44,6 +44,10 @@ Create a new branch starting from @dev@ (the development branch for the next rel
 * Pull in all the changes from the @dev@ branch on the otp remote into your new branch:
 <pre>git pull upstream dev</pre>
 * Make your changes, commit them according to the guidelines and then send the OTP team a fetch request.
+* If it take you a while to finish your changes or you need some update from a newer @dev@ than you branched from, rebase your branch on @dev@. After checking out your branch:
+<pre>git fetch upstream
+git rebase upstream/dev</pre>... And fix any merge conflicts. Do not merge from @dev@ since we want a straight chain of commits based on a fairly recent @dev@.
+* If you create a patch based on someone else's you can do exactly that: branch from someone else's branch (that branches from a fairly recent @dev@).
 
 Each branch should contain logically related commits (for example the implementation of a single feature), not a mixed bag of random changes.
 
