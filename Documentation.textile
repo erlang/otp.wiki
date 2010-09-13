@@ -20,7 +20,9 @@ before @configure@ can be run. When the @configure@ files have been generated, y
 bc. ./configure
 make
 
-If you are building in your own local directory, you might want to supply a "--prefix=<localdir>" argument for ./configure.
+If you are building in your own local directory, you'll need to issue the configure command as follows:
+
+bc. ./configure --prefix=<localdir>
 
 h2{clear:both}. Build the documentation 
 
