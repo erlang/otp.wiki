@@ -86,7 +86,9 @@ When we receive your patch, we will do one of the following (typically within a 
   ** Obviously unsafe coding practices or highly non-portable code.
   ** Mixing of many difference changes and/or unnecessary re-indentation of code that is not changed. We will ask you to separate the changes into separate commits and/or branches and not change indentation of unchanged code.
 
-You should *not* base any branches on @pu@ branch, as it will be rewinded (rebuilt from scratch) frequently.
+You should *not* base any branches on @pu@ branch, as it will be rebuilt from scratch on top the current development branch frequently.
+
+"Currently in the 'pu' branch":http://erlang.github.com/otp/
 
 h2. Cooking
 
