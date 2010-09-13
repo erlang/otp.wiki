@@ -18,10 +18,18 @@ The @pu@ branch will be rebuilt frequently, so it is bad idea to base branches o
 
 We will send out an information email about the status of the topics on the @pu@ branch approximately twice a week.
 
-You can list all topics currently on the branch like this:
+For the examples below, we assume that you have created a remote like this:
+
+<code>
+git remote add upstream git://github.com/erlang/otp.git
+</code>
+
+For background on this command, see "Forking a project":http://help.github.com/forking/.
+
+You can list all topics currently on the @pu@ branch like this:
 
 <pre>
-git log --oneline --first-parent ccase/r13b04_dev..pu
+git log --oneline --first-parent ccase/r13b04_dev..upstream/pu
 </pre>
 
 The output may look like this:
@@ -51,17 +59,17 @@ Note the @^2@ at the end (it means "follow the second parent of the commit").
 If you just want to build using the @pu@ branch, you don't need to create a local version of it first. You can just do:
 
 <pre>
-git checkout origin/pu
+git checkout upstream/pu
 </pre>
 
 and build as usual. If you do create a local branch, note that you will get merge conflicts if you try to update it using @git pull@. Instead, either do
 
 <pre>
-git branch -f pu origin/pu
+git branch -f pu upstream/pu
 </pre>
 
 if the current branch is not @pu@ or if the current branch is @pu@:
 
 <pre>
-git reset --hard origin/pu
+git reset --hard upstream/pu
 </pre>
