@@ -46,6 +46,12 @@ ts:run(emulator, bs, [batch]).
 
 to run all test suite modules starting with @bs@ (i.e. all modules that test the bit syntax).
 
+To run a specific test case in a module, the full name of the module and test case must be spelled out:
+
+<pre>
+ts:run(emulator, bs_bincomp_SUITE, byte_aligned, [batch]).
+</pre>
+
 Run @ts:help()@ to show some help.
 
 There will currently be 15 or so failed test cases in the @kernel@ application.
