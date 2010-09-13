@@ -51,7 +51,7 @@ The following steps are not necessary if you only want feedback on a proposed ch
 
 * If you are implementing a new feature, also write a new test case and/or test_SUITES. (Note: The primary reason for writing test cases is not to prove that the new feature works correctly, but to make sure that it will be noticed if future changes -- perhaps to code that seems unrelated -- break the feature.)
 
-* If you are implementing a new feature, also update the documentation to describe the feature.
+* If you are implementing a new feature, also update the [[documentation]] to describe the feature.
 
 * Make sure that existing test cases don't fail.
 
