@@ -1,0 +1,21 @@
+If you want to be able to view the entire history of Erlang/OTP (starting with R6B-0, the first open-source release of Erlang/OTP), it is possible to extend the history using two simple commands.
+
+Since "Matthew Foemmel (mfoemmel)":http://github.com/mfoemmel has kindly collected all open-source releases of Erlang/OTP in a single git repository, we will show how to prepend the history in his repository to the history in the "erlang/otp":http://github.com/erlang/otp repository.
+
+Make sure that the current working directory is the top-level directory of a clone of the "erlang/otp":http://github.com/erlang/otp repository.
+
+First fetch the history of Erlang/OTP from mfoemmel's repository at github. Note that almost <b>300 MiB</b> will be downloaded, so make sure you have a fast Internet connection or a lot of patience:
+
+<pre>
+<code>
+git fetch git://github.com/mfoemmel/erlang-otp.git master
+</code>
+</pre>
+
+To prepend mfoemmel's history, execute the following command in the shell:
+
+<pre>
+<code>
+echo "84adefa331c4159d432d22840663c38f155cd4c1 9c6fdd21e4e6573ca6f567053ff3ac454d742bc2" > .git/info/grafts
+</code>
+</pre>
