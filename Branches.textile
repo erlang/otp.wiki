@@ -73,3 +73,51 @@ if the current branch is not @pu@ or if the current branch is @pu@:
 <pre>
 git reset --hard upstream/pu
 </pre>
+
+h3. Creating local branches for the topics in @pu@
+
+To create a local branch for a topic that is included in the @pu@ branch, you can use the following script.
+
+<script src="http://gist.github.com/275033.js"></script>
+
+Assuming that you have defined a remote named @upstream@ that points to the @erlang/otp@ repository, you use it like this:
+
+<pre>
+create-topic-branches upstream/ccase/r13b04_dev..upstream/pu
+</pre>
+
+The output will look like:
+
+<pre>
+git branch -f jp/dependencies_makefile 2924df5^2
+git branch -f is/mnesia-send-compressed 7912b9c^2
+git branch -f yh/fix-re-run-corruption 54077dd^2
+git branch -f egil/binary-gc 067c273^2
+git branch -f wt/ssl-resume-session 097eab3^2
+git branch -f wt/ssl_certreq_send_ca_list 8978d36^2
+git branch -f sc/sctp-connect-nowait 9a94e7c^2
+git branch -f km/http-host-header-fix cd9cbaa^2
+git branch -f va/rb-improvements 62dc0f1^2
+git branch -f uw/shell-tab-completion ac66386^2
+git branch -f cf/compile_warning_as_error df8ea7a^2
+git branch -f cf/epp-macro-overloading f323862^2
+git branch -f bg/otp_build-improvements 762faf3^2
+git branch -f at/odbc_osx_fix 02b8126^2
+git branch -f db/tv_nthtail_fix 51c42b3^2
+git branch -f bd/http_chunk_fix 80f97f7^2
+git branch -f po/odbc-update-delete-no-rows 438cea4^2
+</pre>
+
+To create only the local branch you are interested, copy and paste the command for the branch and execute it.
+
+You can also pipe the output of @create-topic-branches@ to @sh@ if you would want to create all topic branches:
+
+<pre>
+create-topic-branches upstream/ccase/r13b04_dev..upstream/pu | sh
+</pre>
+
+or you could run the command through @grep@ before invoking the shell. For example:
+
+<pre>
+create-topic-branches upstream/ccase/r13b04_dev..upstream/pu | grep "bg/" | sh
+</pre>
