@@ -23,7 +23,7 @@ h3. /erts/emulator/drivers/common/
 h3. /erts/emulator/hipe/
 
 Erlang's native code compiler. Interaction between Beam and Native code
-
+# <b>"hipe_bif0.tab":http://github.com/erlang/otp/blob/master/erts/emulator/hipe/hipe_bif0.tab</b> 'Secret' erlang functions for destructive array operations.
 
 h1. /lib/ 
 
