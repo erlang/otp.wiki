@@ -21,3 +21,4 @@ h2{clear:both}. Development
 h2{clear:both}. Miscellaneous
 
 * [[Extending the history of Erlang/OTP]]
+* [[Projects using Erlang/OTP]]
