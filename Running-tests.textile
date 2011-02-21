@@ -56,6 +56,13 @@ Run @ts:help()@ to show some help.
 
 There will currently be 15 or so failed test cases in the @kernel@ application.
 
+As of R14B02 it is also possibly to start all tests but the erl_interface tests by invoking Common Test directly from the released applications test directory, i.e.
+
+<pre>
+cd release/tests/compiler_test
+ct_run -pa ../test_server/ -suite andor_SUITE -case t_orelse
+</pre>
+
 h2. Examining the results
 
 Open the file @release/tests/test_server/index.html@ in a web browser. Or open @release/tests/test_server/last_test.html@ when a test suite is running to examine the results so far for the currently executing test suite.
