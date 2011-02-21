@@ -63,6 +63,8 @@ cd release/tests/compiler_test
 ct_run -pa ../test_server/ -suite andor_SUITE -case t_orelse
 </pre>
 
+For more information about ct_run see [[http://www.erlang.org/doc/man/ct_run.html]]
+
 h2. Examining the results
 
 Open the file @release/tests/test_server/index.html@ in a web browser. Or open @release/tests/test_server/last_test.html@ when a test suite is running to examine the results so far for the currently executing test suite (in and later R14B02 you want to open the @release/tests/test_server/all_runs.html@ file to get to the currently running test)
