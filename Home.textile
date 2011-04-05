@@ -15,6 +15,7 @@ h2{clear:both}. Development
 * Coding conventions
 * [[Running tests]]
 * [[Submitting patches]]
+** [[Faq: what kind of patches will be approved?]]
 * [[Refining patches using git]]
 * [[Routemap source-tree]]
 
