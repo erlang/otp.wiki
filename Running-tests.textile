@@ -60,7 +60,7 @@ As of R14B02 it is also possibly to start all tests but the erl_interface tests 
 
 <pre>
 cd release/tests/compiler_test
-ct_run -pa ../test_server/ -suite andor_SUITE -case t_orelse
+$ERL_TOP/bin/ct_run -pa ../test_server/ -suite andor_SUITE -case t_orelse
 </pre>
 
 For more information about ct_run see [[http://www.erlang.org/doc/man/ct_run.html]]
