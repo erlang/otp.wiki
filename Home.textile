@@ -16,6 +16,7 @@ h2{clear:both}. Development
 * [[Running tests]]
 * [[Submitting patches]]
 ** [[Faq: what kind of patches will be approved?]]
+** [[Writing-good-commit-messages]]
 * [[Refining patches using git]]
 * [[Routemap source-tree]]
 
