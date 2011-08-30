@@ -3,7 +3,7 @@ h2. Building
 Build the tests like this
 
 <pre>
-ERL_TOP=`pwd` make release_tests
+ERL_LIBS=`pwd`/lib ERL_TOP=`pwd` make release_tests
 </pre>
 
 h2. Running
