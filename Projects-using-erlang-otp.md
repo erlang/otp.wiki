@@ -1,6 +1,6 @@
-GitHub egitd,[15] a replacement for stock git-daemon that ships with Git
-CouchDB, a document based database that uses MapReduce
-ejabberd, an Extensible Messaging and Presence Protocol (XMPP) instant messaging server
+*GitHub egitd,[15] a replacement for stock git-daemon that ships with Git
+*CouchDB, a document based database that uses MapReduce
+*ejabberd, an Extensible Messaging and Presence Protocol (XMPP) instant messaging server
 Facebook chat system,[13] based on ejabberd[14]
 RabbitMQ, an implementation of Advanced Message Queuing Protocol (AMQP)
 SimpleDB, a distributed database that is part of Amazon Web Services[16]
