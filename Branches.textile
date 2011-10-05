@@ -2,19 +2,33 @@ We use the following branches for Erlang/OTP.
 
 h2. master
 
-The @master@ branch is only used for releases. It will typically only be updated at the time of a new release.
-
-h2. dev
-
-We only merge tested changes to the @dev@ branch (and simple changes that are obviously correct). You can safely base branches on the @dev@ branch. It will not be rewinded. Typically, everything in the development branch will be included in the next release.
+The @master@ branch is used for the upcoming major @RXX---@ releases. It will contain major changes and new features from the OTP-team and the open-source community.
+We only merge tested changes to the @master@ branch. You can safely base branches on the @master@ branch. It will not be rewinded.
+Typically, everything in the master branch will be included in the next major release.
+The master branch should include all new features or major changes to Erlang/OTP.
+The master branch will also include everything that is currently in the @maint@ branch.
 
 h2. pu ('proposed updates')
 
-The @pu@ branch contains everything in the development branch and merges of all topic branches that have not yet graduated to the development branch. There is a web page with an overview of what is currently included: "Currently in the 'pu' branch":http://erlang.github.com/otp/.
+The @pu@ branch contains everything in the master branch and merges of all topic branches not yet graduated to the master branch.
+There is a web page with an overview of what is currently included: "Currently in the 'pu' branch":http://erlang.github.com/otp/.
 
-The @pu@ branch will be rebuilt frequently, so it is bad idea to base branches on it.
+The @pu@ branch will be rebuilt frequently, you should not base branches upon it.
 
-We will send out an information email (_What is cooking in erlang/otp_) about the status of the topics on the @pu@ branch approximately twice a week.
+We will send out an information email (_What is cooking in erlang/otp_) about the status of the topics on the @pu@ branches approximately twice a week.
+
+h2. maint
+
+The @maint@ branch is used for the upcoming major @R--XXX@ releases. We only merge tested changes to the @maint@ branch (and simple changes that are obviously correct). You can safely base branches on the @maint@ branch. It will not be rewinded. Typically, everything in the maintenance branch will be included in the next release.
+The maintenance branch should not include any new features, the focus of this branch is bug fixes and improvements.
+
+h2. maint-pu ('proposed updates')
+
+The @maint-pu@ branch contains everything in the maintenance branch and merges of all topic branches not yet graduated to the maintenance branch. There is a web page with an overview of what is currently included: "Currently in the 'maint-pu' branch":http://erlang.github.com/otp/.
+
+The @maint-pu@ branch will be rebuilt frequently; you should not base branches upon it.
+
+We will send out an information email (_What is cooking in erlang/otp_) about the status of the topics on the @pu@ branches approximately twice a week.
 
 For the examples below, we assume that you have created a remote like this:
 
@@ -28,12 +42,12 @@ h3. What is currently included in the @pu@ branch?
 
 The easiest way to find out what is included in the @pu@ branch is to look at the following web page:
 
-"Currently in the 'pu' branch":http://erlang.github.com/otp/ 
+"Currently in the 'pu' branch":http://erlang.github.com/otp/
 
-Alternately, using the command line, you can use a command like this:
+Alternately, you can use a command like this:
 
 <pre>
-git log --oneline --first-parent upstream/dev..upstream/pu
+git log --oneline --first-parent upstream/maint..upstream/pu
 </pre>
 
 to list all topics currently merged into the @pu@ branch.
@@ -61,7 +75,9 @@ If you just want to build using the @pu@ branch, you don't need to create a loca
 <pre>
 git checkout upstream/pu
 </pre>
-
+or
+<pre>git checkout upstream/maint-pu
+</pre>
 and build as usual. If you do create a local branch, note that you will get merge conflicts if you try to update it using @git pull@. Instead, either do
 
 <pre>
@@ -83,7 +99,7 @@ To create a local branch for a topic that is included in the @pu@ branch, you ca
 Assuming that you have defined a remote named @upstream@ that points to the @erlang/otp@ repository, you use it like this:
 
 <pre>
-create-topic-branches upstream/dev..upstream/pu
+create-topic-branches upstream/master..upstream/pu
 </pre>
 
 The output will look like:
@@ -108,16 +124,16 @@ git branch -f bd/http_chunk_fix 80f97f7^2
 git branch -f po/odbc-update-delete-no-rows 438cea4^2
 </pre>
 
-To create only the local branch you are interested, copy and paste the command for the branch and execute it.
+To create only the local branch you are interested in, copy and paste the command for the branch and execute it.
 
-You can also pipe the output of @create-topic-branches@ to @sh@ if you would want to create all topic branches:
+You can also pipe the output of @create-topic-branches@ to @sh@ if you want to create all topic branches:
 
 <pre>
-create-topic-branches upstream/dev..upstream/pu | sh
+create-topic-branches upstream/master..upstream/pu | sh
 </pre>
 
 or you could run the command through @grep@ before invoking the shell. For example:
 
 <pre>
-create-topic-branches upstream/dev..upstream/pu | grep "bg/" | sh
+create-topic-branches upstream/master..upstream/pu | grep "bg/" | sh
 </pre>
