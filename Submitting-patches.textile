@@ -4,23 +4,24 @@ The recommended way of sending patches is described on this page. Basically, you
 
 If you follow the instructions, you should receive a response within one workday.
 
-By following the instructions, you will help to minimize the time Erlang/OTP team spends doing unproductive work, and that will ultimately be of benefit for all users of Erlang/OTP.
+By following the instructions, you help the Erlang/OTP team to be more productive, ultimately benefiting all Erlang/OTP users.
 
 h3. What will happen with patches sent as attachments?
 
-If you send us a patch in other ways than described on this page, it will mean more work for us and we cannot guarantee anything. It is up to the maintainer for that part of OTP to decide whether (s)he will pick up the patch.
+If you submit a patch in a way other than what is described here, it implies more work for the Erlang/OTP team. In that case we cannot guarantee anything. It is up to the maintainer for that part of OTP to decide whether (s)he will pick up the patch.
 
-That said, if your patch fixes a bug that *we* consider severe (for example, bugs that are likely to hit many users and cause the system not to start, corrupt data, or cause a crash), we will take care of it anyway. (We never apply patches without verification, so "take care of" may mean that we will correct the bug in a way that we'll find better.)
+If the patch corrects a bug considered severe by the Erlang/OTP team we will take care of it regardless of how it was submitted. This includes bugs related to system startup, corrupt data and bugs causing VM crashes. We never apply patches without verification, and may implement the patch in a way we find better than the original patch.
 
 h3. What about pull requests?
 
-We prefer emails, so that the discussion about patches will get archived so that other people can learn from them.
+We do not currently use pull requests.
+Patches by email is preferred, as the patch discussion will be archived, enabling users to learn from the discussion.
 
 h2. Setting up user information
 
-Please set up consistent user information before starting with your real name and working
-email address on all your computers (for example the same email addressed that is subscribed
-@erlang-patches@ mailing list). For quick reference, here are the needed commands:
+Please have git setup with consistent user information before sending a patch. Preferably with your real name and a
+working email address (the one you use on the @erlang-patches@ mailing list, for example).
+For quick reference, here are the relevant git commands:
 
 <pre>
 git config --global user.name "Your Name Comes Here"
@@ -29,33 +30,39 @@ git config --global user.email you@yourdomain.example.com
 
 h2. Branching out
 
-Create a new branch starting from @dev@ (the development branch for the next release). You can do this via the following instructions (assuming you already have a github account and you are signed in):
+If you are submitting a bugfix, or minor improvement:
+Create a new branch starting from @maint@ (the maintenance branch for the current major release).
 
-* Browse to the <a href="http://github.com/erlang/otp">Erlang/OTP git project page</a> and hit the little 'fork' button to create your own fork of the repository (you only have to do this once).
-* After the 'hardcore forking action' has completed, checkout a copy of your new fork via 'your' clone url:
+If you are submitting a major change, or a new feature:
+Create a new branch starting from @master@ (the development branch for the next major release).
+
+You can do this via the following instructions (assuming you already have a github account and you are signed in):
+
+* Browse to the <a href="http://github.com/erlang/otp">Erlang/OTP git project page</a> and hit the 'fork' button to create your own fork of the repository (you only have to do this once).
+* After the 'hardcore forking action' has completed, checkout a copy of your new fork via 'your' clone URL:
 <pre>git clone git@github.com:your_username/otp.git</pre>
-* cd into the new 'otp' directory created.
-* Create a remote pointing to the OTP master repository.
+* cd into the newly created 'otp' directory
+* Create a remote pointing to the OTP repository.
 <pre>git remote add upstream git://github.com/erlang/otp.git</pre>
 * Create a new remote branch to hold your changes (use a descriptive name for the particular change you're making):
 <pre>git push origin origin:refs/heads/new_feature_name</pre>
 * Start tracking the new branch (this will switch you to the new branch too):
 <pre>git checkout &#45;-track -b new_feature_name origin/new_feature_name</pre>
-* Pull in all the changes from the @dev@ branch on the otp remote into your new branch:
-<pre>git pull upstream dev</pre>
+* Pull in all the changes from the @master@ branch on the otp remote into your new branch:
+<pre>git pull upstream master</pre>
 * Make your changes, commit them according to the guidelines and then send the OTP team a fetch request.
-* If it take you a while to finish your changes or you need some update from a newer @dev@ than you branched from, rebase your branch on @dev@. After checking out your branch:
+* If it take you a while to finish your changes or you need some update from a newer @master@ than you branched from, rebase your branch on @master@. After checking out your branch:
 <pre>git fetch upstream
-git rebase upstream/dev</pre>... And fix any merge conflicts. Do not merge from @dev@ since we want a straight chain of commits based on a fairly recent @dev@.
-* If you create a patch based on someone else's you can do exactly that: branch from someone else's branch (that branches from a fairly recent @dev@).
+git rebase upstream/master</pre>... And fix any merge conflicts. Do not merge from @master@ since we want a straight chain of commits based on a fairly recent @master@.
+* If you create a patch based on someone else's you can do exactly that: branch from someone else's branch (that branches from a fairly recent @master@).
 
-Each branch should contain logically related commits (for example the implementation of a single feature), not a mixed bag of random changes.
+Each branch should contain conceptually related commits (for example the implementation of a single feature), not a mixed set of random changes.
 
 See <a href="http://help.github.com/forking/">forking tips on GitHub</a>, for managing the OTP team branches as the upstreams.
 
 h2. Committing the patch
 
-* Make separate commits for separate changes. If you cannot describe what the commit does in one sentence, it is probably a mix of logically separate changes and should be separated into several commits.
+* Make separate commits for separate changes. If you cannot describe what the commit does in one sentence, it is probably a mix of changes and should be separated into several commits.
 
 * To make it possible to use the powerful @git bisect@ command, make sure that each commit can be compiled and that it works.
 
@@ -65,27 +72,33 @@ h2. Committing the patch
 
 * Check for unnecessary whitespace before committing with @git diff --check@.
 
-h2. Making a patch OTP-worthy
+h2. Making a patch OTP-compliant
 
 The following steps are not necessary if you only want feedback on a proposed change, but are ultimately necessary if you want it to be included in OTP.
 
+* Make sure existing test cases does not fail.
+
+* Make sure the patch builds and works on all major platforms (many patches we receive works on Linux but not on Windows).
+
+* Make sure your changes follow the coding and indentation style of the code surrounding your changes. (At some point in the future, there will be a style guide, either included in the documentation or on some web site, but it is not ready yet.)
+
+* In most code (Erlang and C), indentation is 4 steps using tabs and spaces. *Tabs are always 8 steps.* (If you use Emacs, use Erlang-mode, and add @(setq c-basic-offset 4)@ to @.emacs@ to get C code correctly indented.)
+
+h3. Base your branch on @maint@
+
 * If you are fixing a bug, write a test case *before* fixing the bug (so that you'll know that the test case catches the bug). For applications without a test suite in the git repository, it would be appreciated if you provide a small code sample in the commit message or email a module that will provoke the failure.
+
+
+h3. Base your branch on @master@
 
 * If you are implementing a new feature, also write a new test case and/or test_SUITES. (Note: The primary reason for writing test cases is not to prove that the new feature works correctly, but to make sure that it will be noticed if future changes -- perhaps to code that seems unrelated -- break the feature.)
 
 * If you are implementing a new feature, also update the [[documentation]] to describe the feature.
 
-* Make sure that existing test cases don't fail.
-
-* Make sure that the patch builds and works on all major platforms (many patches we receive works on Linux but not on Windows).
-
-* Make sure that the patch does not break backward compatibility. In general, we only break backward compatibility in major releases and only for a very good reason and usually after first deprecating the feature one or two releases beforehand.
+* Make sure the patch does not break backward compatibility. In general, we only break backward compatibility in major releases and only for a very good reason and usually after first deprecating the feature one or two releases beforehand.
 
 * In general, language changes/extensions or major updates to Kernel and Stdlib also require an EEP (Erlang Enhancement Proposal) to be written and approved before they can be included in OTP.
 
-* Make sure that your changes follow the coding and indentation style of the code surrounding your changes. (At some point in the future, there will be a style guide, either included in the documentation or on some web site, but it is not ready yet.)
-
-* In most code (Erlang and C), indentation is 4 steps using tabs and spaces. *Tabs are always 8 steps.* (If you use Emacs, use Erlang-mode, and add @(setq c-basic-offset 4)@ to @.emacs@ to get C code correctly indented.)
 
 h2. Sending the patch
 
@@ -104,9 +117,9 @@ https://github.com/bjorng/otp/compare/my-cool-updates
 https://github.com/bjorng/otp/compare/my-cool-updates.patch
 </pre>
 
-For the diff to be correct you need to make sure that the default branch configured on github is set to @dev@ (which is the case when you fork) and is up to date (same as upstream/dev).
+For the diff to be correct you need to make sure that the default branch configured on github is set to @maint@ or @master@ (which is the case when you fork) and is up to date (same as upstream/BRANCH).
 
-(We also accept *inline* patches compatible with format generated by @git format-patch@, but please make sure that your email client has not garbled the message.)
+(We also accept *inline* patches compatible with format generated by @git format-patch@, but please make sure your email client has not garbled the message.)
 
 h2. Receiving your patch
 
@@ -114,14 +127,14 @@ When we receive your patch, we will do one of the following (typically within a 
 
 * If there are simple things that will need to be fixed (for example, providing more information in the commit message instead of in the email), we will ask you to do that.
 
-* Otherwise, if your patch is not obviously wrong or inappropriate, we will merge it to the @pu@ ("proposed updates") branch, even if it lacks test cases and/or documentation (i.e. it need not be OTP-worthy).
+* Otherwise, if your patch is not obviously wrong or inappropriate, we will merge it to the appropriate @pu@ ("proposed updates") branch, even if it lacks test cases and/or documentation (i.e. it need not be OTP-compliant).
 
 * Otherwise, if it is obviously wrong or inappropriate, we will tell you so. Reasons for immediate rejections include (but are not limited to):
   ** Blatantly breaking backward compatibility.
   ** Obviously unsafe coding practices or highly non-portable code.
-  ** Mixing of many difference changes and/or unnecessary re-indentation of code that is not changed. We will ask you to separate the changes into separate commits and/or branches and not change indentation of unchanged code.
+  ** Mixing of many different changes and/or unnecessary re-indentation of code that is not changed. We will ask you to separate the changes into separate commits and/or branches and not change indentation of unchanged code.
 
-You should *not* base any branches on @pu@ branch, as it will be rebuilt from scratch on top the current development branch frequently.
+You should *not* base any branches on a @pu@ branch, as it will frequently be rebuilt from scratch on top of the current development branch.
 
 "Currently in the 'pu' branch":http://erlang.github.com/otp/
 
@@ -129,9 +142,11 @@ h2. Testing
 
 We run automatic tests and builds of the @pu@ branch.
 
-If a branch include in @pu@ causes a build problem, that branch will be dropped. We will reinstate the branch if/when we receive a correction.
+If a branch included in @pu@ causes a build problem, that branch will be dropped. We will reinstate the branch if/when we receive a correction.
 
-We might also drop a branch if it causes test case to fail (depending on both the number of failed test cases as well as the kind of failures).
+We might also drop a branch if it causes test cases to fail.
+
+We might also drop a branch if we want to address the issue in a different way.
 
 h2. Cooking
 
@@ -139,14 +154,14 @@ Patches will "cook" in the @pu@ branch until they graduate or are dropped.
 
 The following may happen to a patch (one or more times):
 
-* If a patch is not OTP-worthy, it can be replaced with a new or extended version, either by the original author or by someone else.
+* If a patch is not OTP-compliant, it can be replaced with a new or extended version, either by the original author or by someone else.
 
-* If build problems are found on some platform (or there are many failing test cases) not found before it was been included in @pu@, it may be removed from @pu@ until the problems have been fixed.
+* If build problems are found on some platform (or there are many failing test cases) not found before it was included in @pu@, it may be removed from @pu@ until the problems have been corrected.
 
-* Anyone can criticize, suggest improvements, or report that a patch breaks existing applications. If the serious problems remain, and no good way of fixing them can be found, the patch may be dropped.
+* Anyone can criticise, suggest improvements, or report that a patch breaks existing applications. If the serious problems remain, and no good way of correcting them can be found, the patch may be dropped.
 
 * Patches with known issues that have been inactive for a long time will be dropped.
 
 h2. Graduating
 
-Usually a patch will graduate to the @dev@ branch when it passes the criteria for OTP-worthiness. Usually the maintainer for the application in question will decide when a patch will graduate, but for larger patches and for patches on the borderline of breaking backward compatibility, several people in the OTP group may be involved in the decision.
+Usually a patch will graduate to the @maint@ or @master@ branch when it passes the criteria for being OTP-compliant. Application-maintainer in question will decide when a patch will graduate. For larger patches and for patches on the borderline of breaking backward compatibility, several people in the OTP group will be involved in the graduation process.
