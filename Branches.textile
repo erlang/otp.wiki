@@ -8,25 +8,25 @@ Typically, everything in the master branch will be included in the next major re
 The master branch should include all new features or major changes to Erlang/OTP.
 The master branch will also include everything that is currently in the @maint@ branch.
 
-h2. pu ('proposed updates')
+h2. master-pu ('proposed updates')
 
-The @pu@ branch contains everything in the master branch and merges of all topic branches not yet graduated to the master branch.
-There is a web page with an overview of what is currently included: "Currently in the 'pu' branch":http://erlang.github.com/otp/.
+The @master-pu@ branch contains everything in the master branch and merges of all topic branches not yet graduated to the master branch.
+There is a web page with an overview of what is currently included: "Currently in the 'master-pu' branch":http://erlang.github.com/otp/.
 
-The @pu@ branch will be rebuilt frequently, you should not base branches upon it.
+The @master-pu@ branch will be rebuilt frequently, you should not base branches upon it.
 
-We will send out an information email (_What is cooking in erlang/otp_) about the status of the topics on the @pu@ branches approximately twice a week.
+We will send out an information email (_What is cooking in erlang/otp_) about the status of the topics on the @master-pu@ branches approximately twice a week.
 
 h2. maint
 
 The @maint@ branch is used for the upcoming minor @R--XXX@ releases. We only merge tested changes to the @maint@ branch (and simple changes that are obviously correct). You can safely base branches on the @maint@ branch. It will not be rewinded. Typically, everything in the maintenance branch will be included in the next release.
 The maintenance branch should not include any new features, the focus of this branch is bug fixes and improvements.
 
-h2. maint-pu ('proposed updates')
+h2. pu ('proposed updates')
 
-The @maint-pu@ branch contains everything in the maintenance branch and merges of all topic branches not yet graduated to the maintenance branch. There is a web page with an overview of what is currently included: "Currently in the 'maint-pu' branch":http://erlang.github.com/otp/.
+The @pu@ branch contains everything in the maintenance branch and merges of all topic branches not yet graduated to the maintenance branch. There is a web page with an overview of what is currently included: "Currently in the 'pu' branch":http://erlang.github.com/otp/.
 
-The @maint-pu@ branch will be rebuilt frequently; you should not base branches upon it.
+The @pu@ branch will be rebuilt frequently; you should not base branches upon it.
 
 We will send out an information email (_What is cooking in erlang/otp_) about the status of the topics on the @pu@ branches approximately twice a week.
 
