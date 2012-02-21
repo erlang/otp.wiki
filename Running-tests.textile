@@ -3,7 +3,7 @@ h2. Building
 Build the tests like this
 
 <pre>
-ERL_LIBS=`pwd`/lib; ERL_TOP=`pwd`; ./otp_build all -a && ./otp_build tests -a
+ERL_LIBS=`pwd`/lib; ERL_TOP=`pwd`; ./otp_build all -a && ./otp_build tests
 </pre>
 
 h2. Running
@@ -63,7 +63,7 @@ cd release/tests/test_server
 $ERL_TOP/bin/ct_run -suite ../compiler_test/andor_SUITE -case t_orelse
 </pre>
 
-For more information about ct_run see [[http://www.erlang.org/doc/man/ct_run.html]]
+Running from the command line still requires you to do the `ts:install()` step above. For more information about ct_run see [[http://www.erlang.org/doc/man/ct_run.html]]
 
 h2. Examining the results
 
