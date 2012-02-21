@@ -3,7 +3,7 @@ h2. Building
 Build the tests like this
 
 <pre>
-ERL_LIBS=`pwd`/lib ERL_TOP=`pwd` make release_tests
+ERL_LIBS=`pwd`/lib; ERL_TOP=`pwd`; ./otp_build all -a && ./otp_build tests -a
 </pre>
 
 h2. Running
