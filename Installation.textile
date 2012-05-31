@@ -29,10 +29,15 @@ bc. sudo aptitude install g++
 
 h3{clear:both}. Compiling
 
-Next, set @ERL_TOP@ the environment variable:
+Next, set the @ERL_TOP@ and @PATH@ environment variables:
 
 bc. cd otp
-export ERL_TOP=`pwd`
+# Bourne Shell
+export ERL_TOP=$PWD
+export PATH=$ERL_TOP/bin:$PATH
+# C Shell
+setenv ERL_TOP $PWD
+setenv PATH $ERL_TOP/bin:$PATH
 
 The repository does not contain a generated @configure@ file, so it must be generated like this:
 
