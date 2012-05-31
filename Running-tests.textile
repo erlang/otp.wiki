@@ -1,9 +1,28 @@
 h2. Building
 
-Build the tests like this
+First make sure ERL_TOP and PATH are configured
 
 <pre>
-ERL_LIBS=`pwd`/lib; ERL_TOP=`pwd`; ./otp_build all -a && ./otp_build tests
+# Bourne Shell
+export ERL_TOP=$PWD
+export PATH=$ERL_TOP/bin:$PATH
+# C Shell
+setenv ERL_TOP $PWD
+setenv PATH $ERL_TOP/bin:$PATH
+</pre>
+
+Then build the tests like this
+
+<pre>
+./otp_build all -a && ./otp_build tests
+</pre>
+If you encounter an error due to problematic entries in ERL_LIBS, unset ERL_LIBS and re-run the failed ./otp_build call:
+
+<pre>
+# Bourne Shell
+unset ERL_LIBS
+# C Shell
+unsetenv ERL_LIBS
 </pre>
 
 h2. Running
