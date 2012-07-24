@@ -68,3 +68,5 @@ Go to [Erlang/OTP at streamfile](https://www.streamfile.com/c/erlang), then fill
 * Select the file using the "Choose file" button
 
 But only do this if someone at OTP has asked for the file, do never send corefiles or other large files if not requested to.
+
+Also send an email to the developer informing her/him that you've submitted the file to streamfile.
