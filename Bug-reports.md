@@ -1,7 +1,6 @@
-
 ## If you'we found a bug
 
-The by far fastest way to handle a bug is of course to fix it and submit a patch. Even a patch that is rudimentary that points out where the faulty code is is better than no patch at all.
+The by far fastest way to handle a bug is of course to fix it and submit a patch. Even a patch that is rudimentary but points out where the faulty code is is better than no patch at all.
 
 The better the problem is isolated and the smaller the test program (or test case) that shows the bug is, the faster it can be fixed, so if at all possible, try to write a small program that provokes the bug.
 
