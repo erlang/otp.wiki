@@ -1,0 +1,63 @@
+=If you'we found a bug=
+
+The by far fastest way to handle a bug is of course to fix it if possible and submit a patch. Even a patch that is rudimentary that points out where the faulty code is is better than no patch at all.
+
+The better the problem is isolated and the smaller the test program (or test case) that shows the bug is, the faster it can be fixed, so if at all possible, try to write a small program that provokes the bug.
+
+When you have a sufficiently small program or example that shows the bug, send it to the 'erlang-bugs' mailing list, together with the following information:
+
+* OTP version (e.g. R15B01)
+* Configure flags when building (e.g. ./configure --enable-halfword-emulator --enable-shared-zlib)
+* Application versions if different than the main distribution
+* Any source patches that may be relevant
+* Operating system/distribution
+
+A description of the bug and any helpful hints that you can think of are also appreciated.
+
+==If the problem seems to be in the virtual machine==
+A typical example may be a BIF that behaves oddly, or crashes/core dumps, but may of course be other things.
+
+In these cases it may be very hard to create a small program that shows the error, but if that's possible, that's of course appreciated...
+
+If the error seems to be in the VM, also supply information about:
+* Any NIF modules (including OTP-supplied modules) that are loaded when the error occurs
+* Any dynamically loaded drivers (including OTP-supplied) that are in use when the error occurs
+* Any parameters used when starting the VM (e.g. -smpdisable +A 1024)
+* Hardware configuration (e.g. 4 core Intel i7 with 4 GB of memory)
+* If there is a core dump, debug the core and do a backtrace for each thread:
+** gdb  /usr/local/lib/erlang/erts-5.9.1/bin/beam.smp ./core
+** info threads
+** thread 1
+** where
+** ...
+** thread 2
+** where
+** ...
+* Describe the circumstances where a crash occured as thoroughly as possible
+* If there is no core, but the erlang VM crashes, enable coredumps with the ulimit/limit command so that the next time the machine crashes, a core will be created.
+* If there is an erl_crash.dump file, try to analyze that with the crashdump_viewer (an erlang module included in OTP) and include at least the slogan in the report
+
+==If OTP wants the whole core file==
+Often when you have VM crashes, OTP will ask you for the complete core dump. For OTP to be able to read the core properly, the binaries usually need to be supplied as well (i.e. beam/beam.smp etc).
+
+The best way to supply OTP with the relevant files is to pack the source tree where the OTP that crashed was built, if that is still available and not cleaned. This means the OTP distribution where you've run configure with the exact same parameters as you used when building the erlang VM that crashed and then have run 'make' to build all the binaries. Pack that in a compressed tar file together with the core and OTP will have a much better chance of finding the bug.
+
+If there is an erl_crash.dump file, supply that as well.
+
+The compressed tar file, which is probably quite large, can be delivered to OTP in many ways. Do however *not* put it on a public webserver without security and post the URL on the list. Core files may contain all sorts of sensitive information you do not want to spread (for security reasons).
+
+You will probably have one single OTP developer to communicate with now, so send any information to her/him directly. Also, it may be a good idea to request a public gpg encryption key to use on any login information you would like to send to the developer. 
+
+The core and binaries can be fetched by OTP from either your FTP/Website, from your dropbox (in which case you could share it only to the developer at OTP) or by sending it through streamfile.
+
+===Sending files through streamfile===
+Go to [https://www.streamfile.com/c/erlang Erlang at streamfile], then fill in the following data:
+* As Branch, select "Support"
+* As Recipients/Email, select "Erlang-support"
+* Click "Advanced (optional)"
+** As additional message, fill in "eid12468139519"
+** Fill in your real name
+** Fill in a valid email address
+* Select the file using the "Choose file" button
+
+But only do this if someone at OTP has asked for the file, do never send corefiles or other large files if not requested to.
