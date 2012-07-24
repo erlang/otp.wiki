@@ -1,4 +1,5 @@
-# If you'we found a bug
+
+## If you'we found a bug
 
 The by far fastest way to handle a bug is of course to fix it and submit a patch. Even a patch that is rudimentary that points out where the faulty code is is better than no patch at all.
 
