@@ -1,4 +1,4 @@
-=If you'we found a bug=
+h2{clear:both}. If you'we found a bug
 
 The by far fastest way to handle a bug is of course to fix it if possible and submit a patch. Even a patch that is rudimentary that points out where the faulty code is is better than no patch at all.
 
@@ -14,7 +14,7 @@ When you have a sufficiently small program or example that shows the bug, send i
 
 A description of the bug and any helpful hints that you can think of are also appreciated.
 
-==If the problem seems to be in the virtual machine==
+h3{clear:both}. If the problem seems to be in the virtual machine
 A typical example may be a BIF that behaves oddly, or crashes/core dumps, but may of course be other things.
 
 In these cases it may be very hard to create a small program that shows the error, but if that's possible, that's of course appreciated...
@@ -37,7 +37,7 @@ If the error seems to be in the VM, also supply information about:
 * If there is no core, but the erlang VM crashes, enable coredumps with the ulimit/limit command so that the next time the machine crashes, a core will be created.
 * If there is an erl_crash.dump file, try to analyze that with the crashdump_viewer (an erlang module included in OTP) and include at least the slogan in the report
 
-==If OTP wants the whole core file==
+h3{clear:both}. If OTP wants the whole core file
 Often when you have VM crashes, OTP will ask you for the complete core dump. For OTP to be able to read the core properly, the binaries usually need to be supplied as well (i.e. beam/beam.smp etc).
 
 The best way to supply OTP with the relevant files is to pack the source tree where the OTP that crashed was built, if that is still available and not cleaned. This means the OTP distribution where you've run configure with the exact same parameters as you used when building the erlang VM that crashed and then have run 'make' to build all the binaries. Pack that in a compressed tar file together with the core and OTP will have a much better chance of finding the bug.
@@ -50,7 +50,7 @@ You will probably have one single OTP developer to communicate with now, so send
 
 The core and binaries can be fetched by OTP from either your FTP/Website, from your dropbox (in which case you could share it only to the developer at OTP) or by sending it through streamfile.
 
-===Sending files through streamfile===
+h4{clear:both}. Sending files through streamfile
 Go to [https://www.streamfile.com/c/erlang Erlang at streamfile], then fill in the following data:
 * As Branch, select "Support"
 * As Recipients/Email, select "Erlang-support"
