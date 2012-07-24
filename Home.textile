@@ -19,6 +19,7 @@ h2{clear:both}. Development
 ** [[Writing-good-commit-messages]]
 * [[Refining patches using git]]
 * [[Routemap source-tree]]
+* [[Bug reports]]
 
 h2{clear:both}. Miscellaneous
 
