@@ -24,16 +24,17 @@ If the error seems to be in the VM, also supply information about:
 * Any dynamically loaded drivers (including OTP-supplied) that are in use when the error occurs
 * Any parameters used when starting the VM (e.g. -smpdisable +A 1024)
 * Hardware configuration (e.g. 4 core Intel i7 with 4 GB of memory)
-* If there is a core dump, debug the core and do a backtrace for each thread:
-** gdb  /usr/local/lib/erlang/erts-5.9.1/bin/beam.smp ./core
-** info threads
-** thread 1
-** where
-** ...
-** thread 2
-** where
-** ...
-* Describe the circumstances where a crash occured as thoroughly as possible
+* If there is a core dump, debug the core and do a backtrace for each thread:<br>
+    $ gdb  /usr/local/lib/erlang/erts-5.9.1/bin/beam.smp ./core<br>
+    (gdb) info threads<br>
+    ...<br>
+    (gdb) thread 1<br>
+    (gdb) where<br>
+    ...<br>
+    (gdb) thread 2<br>
+    (gdb) where<br>
+    ...<br>
+* Describe under which circumstances the crash occured as thoroughly as possible
 * If there is no core, but the erlang VM crashes, enable coredumps with the ulimit/limit command so that the next time the machine crashes, a core will be created.
 * If there is an erl_crash.dump file, try to analyze that with the crashdump_viewer (an erlang module included in OTP) and include at least the slogan in the report
 
@@ -55,9 +56,9 @@ Go to [Erlang/OTP at streamfile](https://www.streamfile.com/c/erlang), then fill
 * As Branch, select "Support"
 * As Recipients/Email, select "Erlang-support"
 * Click "Advanced (optional)"
-** As additional message, fill in "eid12468139519"
-** Fill in your real name
-** Fill in a valid email address
+ + As additional message, fill in "eid12468139519"
+ + Fill in your real name
+ + Fill in a valid email address
 * Select the file using the "Choose file" button
 
 But only do this if someone at OTP has asked for the file, do never send corefiles or other large files if not requested to.
