@@ -2,7 +2,7 @@
 
 The by far fastest way to handle a bug is of course to fix it and submit a patch. Even a patch that is rudimentary but points out where the faulty code is is better than no patch at all.
 
-The better the problem is isolated and the smaller the test program (or test case) that shows the bug is, the faster it can be fixed, so if at all possible, try to write a small program that provokes the bug.
+The better the problem is isolated and the smaller the test program (or test case) that shows the bug is, the faster it can be fixed. If at all possible, try to write a small program that provokes the bug.
 
 When you have a sufficiently small program or example that shows the bug, send it to the 'erlang-bugs' mailing list, together with the following information:
 
