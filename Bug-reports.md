@@ -38,6 +38,11 @@ If the error seems to be in the VM, also supply information about:
 * If there is no core, but the erlang VM crashes, enable coredumps with the ulimit/limit command so that the next time the machine crashes, a core will be created.
 * If there is an erl_crash.dump file, try to analyze that with the crashdump_viewer (an erlang module included in OTP) and include at least the slogan in the report
 
+## If OTP wants you to create a core when the VM hangs rather than crashes
+Sometimes the bug manifests as a hanging process or VM. If OTP needs a core file to analyze the problem, do like this:
+* If you can access the VM, call `os:getpid()` to get the OS pid of the beam process
+* Use `kill -ABRT` to kill the process and dump a core. This only works if the `ulimit` is set so that cores are dumped, otherwise use gcore instead.
+* Use `gcore` to produce a core without killing the process (might hang it for a long time though, so be prepared for interrupted service)
 ## If OTP wants the whole core file
 Often when you have VM crashes, OTP will ask you for the complete core dump. For OTP to be able to read the core properly, the binaries usually need to be supplied as well (i.e. beam/beam.smp etc).
 
