@@ -1,5 +1,6 @@
 h2. Introduction
 
+Make sure you subscribe to "The mailing list":http://erlang.org/mailman/listinfo/erlang-patches 
 The recommended way of sending patches is described on this page. Basically, you push your changes to a git repository and send us an email with a reference to your public git repository and branch.
 
 If you follow the instructions, you should receive a response within one workday.
