@@ -29,6 +29,12 @@ git config --global user.name "Your Name Comes Here"
 git config --global user.email you@yourdomain.example.com
 </pre>
 
+h2. Bug-fix or new feature?
+
+Before you send your patch to us, take a deep thought about your contribution, whether it is a bug-fix och if it is a new feature. If it is a new feature, you will need to provide us further information and the process is slightly longer. 
+If your patch is not a new feature you can stop reading now and skip to next point. 
+If you patch is a new feature you need to make a [[EEPLight]] in about 200 words and put this in the mail that you will send to us. <b>The time-estimation for receiving an answer of interest in this new feature is approximately one month</b>.
+
 h2. Branching out
 
 If you are submitting a bugfix, or minor improvement:
@@ -99,12 +105,6 @@ h3. Base your branch on @master@
 * Make sure the patch does not break backward compatibility. In general, we only break backward compatibility in major releases and only for a very good reason and usually after first deprecating the feature one or two releases beforehand.
 
 * In general, language changes/extensions or major updates to Kernel and STDLIB also require an EEP (Erlang Enhancement Proposal) to be written and approved before they can be included in OTP.
-
-h2. Bug-fix or new feature?
-
-Before you send your patch to us, take a deep thought about your contribution, whether it is a bug-fix och if it is a new feature. If it is a new feature, you will need to provide us further information and the process is slightly longer. 
-If your patch is not a new feature you can stop reading now and skip to next point. 
-If you patch is a new feature you need to make a [[EEPLight]] in about 200 words and put this in the mail that you will send to us. <b>The time-estimation for receiving an answer of interest in this new feature is approximately one month</b>.
 
 h2. Sending the patch
 
