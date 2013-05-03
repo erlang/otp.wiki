@@ -37,12 +37,9 @@ git config --global user.email you@yourdomain.example.com
 
 h2. Branching out
 
-If you are submitting a bugfix, or minor improvement:
-Create a new branch starting from @maint@ (the maintenance branch for the current major release).
+To ease our daily testings, we want all patches based on the @maint@ branch. After review, you may get questioned to rebase your patch on master if we think that your new feature will end up in that branch.
 
-If you are submitting a major change, or a new feature:
-Create a new branch starting from @master@ (the development branch for the next major release).
-
+So, create a new branch starting from @maint@ (the maintenance branch for the current major release).
 You can do this via the following instructions (assuming you already have a github account and you are signed in):
 
 * Browse to the <a href="http://github.com/erlang/otp">Erlang/OTP git project page</a> and hit the 'fork' button to create your own fork of the repository (you only have to do this once).
