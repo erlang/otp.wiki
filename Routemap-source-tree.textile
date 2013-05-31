@@ -46,6 +46,6 @@ h3. /lib/stdlib/src/
 # io.erl, 
 # timer.erl, 
 # unicode.erl 
-
+# beam_lib.erl
 
 Note: feel free to edit and point out more interesting parts of the source code.
