@@ -15,8 +15,7 @@ If the patch corrects a bug considered severe by the Erlang/OTP team we will tak
 
 h3. What about pull requests?
 
-We do not currently use pull requests.
-Sending patches by email is preferred, as the patch discussion will be archived, enabling users to learn from the discussion.
+Pull requests are now handled on a daily basis and your changes will go through essential tests before it will be handled and reviewed by the OTP Team.
 
 h2. Bug-fix or new feature?
 
