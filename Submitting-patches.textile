@@ -1,7 +1,9 @@
 h2. Introduction
 
+The standard way and historically the only way is to submit your patch via our erlang-patches Mailing List.
 Make sure you subscribe to "The mailing list":http://erlang.org/mailman/listinfo/erlang-patches 
-The recommended way of sending patches is described on this page. Basically, you push your changes to a git repository and send us an email with a reference to your public git repository and branch.
+
+The recommended way of sending patches is described on this page. First, you push your changes to a git repository and send us an email with a reference to your public git repository and branch. If mailing is not your cup of tea, you may send us a Pull Request via GitHub. 
 
 If you follow the instructions, you should receive a response within one workday.
 
@@ -16,6 +18,8 @@ If the patch corrects a bug considered severe by the Erlang/OTP team we will tak
 h3. What about pull requests?
 
 Pull requests are now handled on a daily basis and your changes will go through essential tests before it will be handled and reviewed by the OTP Team.
+
+If you are not used to GitHub Pull Requests, please have a look at "Using Pull Requests":https://help.github.com/articles/using-pull-requests to familiarize yourself with the concept.
 
 h2. Bug-fix or new feature?
 
