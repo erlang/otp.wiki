@@ -123,6 +123,10 @@ https://github.com/mygithub/otp/compare/erlang:BASE...my-cool-updates
 https://github.com/mygithub/otp/compare/erlang:BASE...my-cool-updates.patch
 </pre>
 
+And last but not least create a pull request for the patch. 
+
+All this will make sure that we can handle your patch as fast as possible, by getting some automatic building/testing on the patch before we take a look ourselves.
+
 where BASE should be the base branch, @maint@ or @master@.
 
 For the diff to be correct you need to make sure that the default branch configured on github is set to @maint@ or @master@ (which is the case when you fork) and is up-to-date (same as upstream/BRANCH).
