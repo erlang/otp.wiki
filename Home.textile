@@ -11,6 +11,7 @@ h2{clear:both}. Getting started
 
 h2{clear:both}. Development
 
+If you want to check the status of a patch, or view the history of merged patches you can checkout "Our development page":http://www.erlang.org/development/
 * [[Branches]]
 * Coding conventions
 * [[Running tests]]
