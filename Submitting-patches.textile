@@ -25,7 +25,7 @@ h2. Bug-fix or new feature?
 
 Before you send your patch to us, take a deep thought about your contribution, whether it is a bug-fix or if it is a new feature. If it is a new feature, you will need to provide us further information and the process is slightly longer. 
 If your patch is not a new feature you can stop reading now and skip to next point. 
-If you patch is a new feature you need to make a [[EEPLight]] in about 200 words and put this in the mail that you will send to us. <b>The time-estimation for receiving an answer of interest in this new feature is approximately one month</b>.
+If you patch is a new feature you need to make a [[EEP Light]] in about 200 words and put this in the mail that you will send to us. <b>The time-estimation for receiving an answer of interest in this new feature is approximately one month</b>.
 
 h2. Setting up user information
 
@@ -108,7 +108,7 @@ h3. Base your branch on @master@
 
 h2. Sending the patch
 
-Send an email to <code>erlang-patches@erlang.org</code> with a reference to your github repository and name of the branch to pull from (and the [[EEPLight]] document if it is a new feature). To make it really easy for us to fetch the patch, please include the entire git command. For example:
+Send an email to <code>erlang-patches@erlang.org</code> with a reference to your github repository and name of the branch to pull from (and the [[EEP Light]] document if it is a new feature). To make it really easy for us to fetch the patch, please include the entire git command. For example:
 
 <pre>
 git fetch git://github.com/bjorng/otp.git my-cool-updates
@@ -139,7 +139,7 @@ Irrespective if your patch is a _new feature_ or a _bug-fix_, you will get a con
 
 If your patch is a _new feature_, this is what is going to happen:
 
-# You are sending your patch to us (with the Erlang/OTP EEPLight document).
+# You are sending your patch to us (with the Erlang/OTP EEP Light document).
 # We receive your patch and send a confirmation mail that we have received your patch. Time estimation: 1 working day
 # After we first receive your feature patch proposal you will get an acknowledgement within a couple of days that it has been received. After that the patch will be reviewed by a an OTP developer. In this review process the feature will be triaged. It may take some time to run through our queue but we aim at having a triage answer within 3-4 weeks:
 ## Green light - Feature patch proposal is sound and the proposed design looks good.
