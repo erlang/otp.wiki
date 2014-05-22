@@ -41,8 +41,13 @@ h3. /lib/stdlib/src/
 
 # array.erl, 
 # dict.erl, 
+# gb_trees.erl
+# lists.erl
+# string.erl
 # ets.erl, 
-# gen_server.erl 
+# gen_server.erl
+# gen_fsm.erl 
+# gen_event.erl
 # io.erl, 
 # timer.erl, 
 # unicode.erl 
