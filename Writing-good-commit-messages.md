@@ -35,7 +35,7 @@ DO
 
 DON'T
 -----
-* Don't end the summary line with a period.
+* Don't end the summary line with a period - it's a title and titles don't end with a period.
 
 Tips
 ----
