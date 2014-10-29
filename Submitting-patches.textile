@@ -22,7 +22,7 @@ If you are not used to GitHub Pull Requests, please have a look at "Using Pull R
 
 h2. Bug-fix or new feature?
 
-Before you send your patch to us, give it a proper review, whether it is a bug-fix or if it is a new feature. If it is a new feature, you will need to provide us further information and the process is slightly longer. 
+Before you send your patch to us, give it a proper review and consider if it is a bug-fix or a new feature. If it is a new feature, you will need to provide us further information and the process is slightly longer. 
 If your patch is not a new feature you can stop reading now and skip to next point. 
 If you patch is a new feature you need to make a [[EEP Light]] in about 200 words and put this in the mail that you will send to us. <b>The time-estimation for receiving an answer of interest in this new feature is approximately one month</b>.
 
