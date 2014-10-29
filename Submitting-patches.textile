@@ -1,13 +1,13 @@
 h2. Introduction
 
-The standard way and historically the only way is to submit your patch via our erlang-patches Mailing List.
-Make sure you subscribe to "The mailing list":http://erlang.org/mailman/listinfo/erlang-patches 
-
-The recommended way of sending patches is described on this page. First, you push your changes to a git repository and send us an email with a reference to your public git repository and branch. If mailing is not your cup of tea, you may send us a Pull Request via GitHub. 
+The recommended way of sending patches is described on this page. First, create a new branch and commit your patch, push your changes to your GitHub repository and open a new Pull Request.  
 
 If you follow the instructions, you should receive a response within one workday.
 
 By following the instructions, you help the Erlang/OTP team to be more productive, ultimately benefiting all Erlang/OTP users.
+
+Previously the standard way, and historically the only way, was to submit your patch via our erlang-patches Mailing List.
+Make sure you subscribe to "The mailing list":http://erlang.org/mailman/listinfo/erlang-patches 
 
 h3. What will happen with patches sent as attachments?
 
