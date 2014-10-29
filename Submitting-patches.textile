@@ -6,8 +6,7 @@ If you follow the instructions, you should receive a response within one workday
 
 By following the instructions, you help the Erlang/OTP team to be more productive, ultimately benefiting all Erlang/OTP users.
 
-Previously the standard way, and historically the only way, was to submit your patch via our erlang-patches Mailing List.
-Make sure you subscribe to "The mailing list":http://erlang.org/mailman/listinfo/erlang-patches 
+Previously the standard way, and historically the only way, was to submit your patch via our erlang-patches Mailing List. Make sure you subscribe to "The mailing list":http://erlang.org/mailman/listinfo/erlang-patches 
 
 h3. What will happen with patches sent as attachments?
 
