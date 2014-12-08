@@ -13,7 +13,7 @@ The following packages (Ubuntu 9.10) are dependencies for Erlang/OTP:
 
 For building Erlang/OTP base,
 
-bc. aptitude install autoconf libncurses-dev
+bc. aptitude install autoconf libncurses-dev build-essential
 
 For building Erlang/OTP with wxWidgets:
 
