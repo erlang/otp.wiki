@@ -25,6 +25,8 @@ unset ERL_LIBS
 unsetenv ERL_LIBS
 </pre>
 
+When working on a patch, you can use `make` to recompile everything without having to reconfigure. You can also use `make` inside the directory of the application you are working on, as long as ERL_TOP and TARGET are defined. TARGET must be set to the target system, for example "x86_64-unknown-linux-gnu".
+
 h2. Running
 
 To run the test first do:
