@@ -166,11 +166,12 @@ In some cases and for various reasons a proposal will be rejected.
 
 If your patch is a _bug-fix_, this is what is going to happen:
 
-# You are sending your patch to us (with appropriate links)
+# You are sending your patch to us as a pull request or with appropriate links 
+# The patch is fetched and built by a script
+# Iff it builds and the commit message passes the check, it is added to our internal system
 # We receive your patch and it is roughly examined. Time estimation: 1 working day
-# Your patch is merged to the appropriate 'pu' branch
-# Tests are run and your patch is examined further. Time estimation: 1 working day
-# Your patch is reviewed by the responsible developers. Time estimation: 1-3 working days
+# Your patch is reviewed by the responsible developers. 
+# Tests are run and your patch is examined further. Time estimation: 1-3 working day
 # If and only if the outcome of testing and building your patch with Erlang/OTP is positive your patch is merged to the appropriate master or maint branch.
 
 * Otherwise, if the patch is obviously wrong or inappropriate, we will tell you so. Reasons for immediate rejections include (but are not limited to):
@@ -178,15 +179,7 @@ If your patch is a _bug-fix_, this is what is going to happen:
   ** Obviously unsafe coding practices or highly non-portable code.
   ** Mixing of many different changes and/or unnecessary re-indentation of code that is not changed. We will ask you to separate the changes into separate commits and/or branches and not change indentation of unchanged code.
 
-You should *not* base any branches on a @pu@ branch, as it will frequently be rebuilt from scratch on top of the current development branch.
-
-"Currently in the 'pu' branch":http://erlang.github.com/otp/
-
 h2. Testing
-
-We run automatic tests and builds of the @pu@ branch.
-
-If a branch included in @pu@ causes a build problem, that branch will be dropped. We will reinstate the branch if/when we receive a correction.
 
 We might also drop a branch if it causes test cases to fail.
 
@@ -194,13 +187,12 @@ We might also drop a branch if we want to address the issue in a different way.
 
 h2. Cooking
 
-Patches will "cook" in the @pu@ branch until they graduate or are dropped.
 
 The following may happen to a patch (one or more times):
 
 * If a patch is not OTP-compliant, it can be replaced with a new or extended version, either by the original author or by someone else.
 
-* If build problems are found on some platform (or there are many failing test cases) not found before it was included in @pu@, it may be removed from @pu@ until the problems have been corrected.
+* If build problems are found on some platform (or there are many failing test cases) not found before it was included for testing, it will be removed until the problems have been corrected.
 
 * Anyone can criticise, suggest improvements, or report that a patch breaks existing applications. If the serious problems remain, and no good way of correcting them can be found, the patch may be dropped.
 
