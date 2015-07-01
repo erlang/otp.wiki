@@ -25,7 +25,7 @@ bc. aptitude install libwxgtk2.8-dev libgl1-mesa-dev libglu1-mesa-dev libpng3
 
 For building Erlang/OTP with jinterface:
 
-bc. aptitude install sun-java6-jre sun-java6-jdk sun-java6-bin
+bc. aptitude install default-jdk
 
 For building Erlang/OTP with Orber and other c++ projects:
 
