@@ -4,7 +4,9 @@ The by far fastest way to handle a bug is of course to fix it and submit a patch
 
 The better the problem is isolated and the smaller the test program (or test case) that shows the bug is, the faster it can be fixed. If at all possible, try to write a small program that provokes the bug.
 
-When you have a sufficiently small program or example that shows the bug, go to the **Issue Tracker** at [bugs.erlang.org](http://bugs.erlang.org) to report the bug.
+When you have a sufficiently small program or example that shows the bug, go to the **JIRA Issue Tracker** at [bugs.erlang.org](http://bugs.erlang.org) to report the bug.
+
+When you submit a pull request on Github, mention the issue ID (e.g. "ER-1") in the title of the pull request, or the commit message, to make it visible on JIRA.
 
 **Please include the following information**:
 
