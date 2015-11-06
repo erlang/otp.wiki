@@ -49,7 +49,7 @@ Sometimes the bug manifests as a hanging process or VM. If OTP needs a core file
 * Use `gcore` to produce a core without killing the process (might hang it for a long time though, so be prepared for interrupted service)
 
 ## If OTP wants the whole core file
-Often when you have VM crashes, OTP will ask you for the complete core dump. For OTP to be able to read the core properly, the binaries usually need to be supplied as well (i.e. beam/beam.smp etc).
+If you have VM crashes, OTP may ask you for the complete core dump. For OTP to be able to read the core properly, the binaries usually need to be supplied as well (i.e. beam/beam.smp etc).
 
 The best way to supply OTP with the relevant files is to pack the source tree where the OTP that crashed was built, if that is still available and not cleaned. This means the OTP distribution where you've run configure with the exact same parameters as you used when building the erlang VM that crashed and then have run 'make' to build all the binaries. Pack that in a compressed tar file together with the core and OTP will have a much better chance of finding the bug.
 
