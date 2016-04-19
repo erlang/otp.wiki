@@ -1,28 +1,26 @@
 h2. Introduction
 
-The recommended way of sending patches is described on this page. First, create a new branch and commit your patch, push your changes to your GitHub repository and open a new Pull Request.  
+The recommended way of contributing to Erlang/OTP is described here. Create a new branch and commit your patch, push your changes to your GitHub repository and open a new Pull Request.
 
-If you follow the instructions, you should receive a response within one workday.
+Please follow the instructions to help the Erlang/OTP team to be more productive, ultimately benefiting all Erlang/OTP users. You should receive a response within one work day.
 
-By following the instructions, you help the Erlang/OTP team to be more productive, ultimately benefiting all Erlang/OTP users.
+Previously the only and standard way to submit your patch was to send it via our erlang-patches mailing list. Subscribe to "The mailing list":http://erlang.org/mailman/listinfo/erlang-patches 
 
-Previously the standard way, and historically the only way, was to submit your patch via our erlang-patches Mailing List. Make sure you subscribe to "The mailing list":http://erlang.org/mailman/listinfo/erlang-patches 
+h3. What will happen with patches submitted via the mailing list?
 
-h3. What will happen with patches sent as attachments?
+If you submit a patch in different way from what is described here, it would introduce more work for the Erlang/OTP team. In that case we cannot guarantee anything and it is up to the maintainer for that part of OTP to decide whether they will pick up the patch.
 
-If you submit a patch in a way other than what is described here, it implies more work for the Erlang/OTP team. In that case we cannot guarantee anything. It is up to the maintainer for that part of OTP to decide whether (s)he will pick up the patch.
-
-If the patch corrects a bug considered severe by the Erlang/OTP team we will take care of it regardless of how it was submitted. This includes bugs related to system startup, corrupt data and bugs causing VM crashes. We never apply patches without verification, and may implement the patch in a way we find better than the original patch.
+If the patch corrects a bug that the Erlang/OTP team considers severe, we will take care of it regardless of how it was submitted. This includes bugs related to system startup, corrupt data and bugs causing VM crashes. We never apply patches without verification, and may implement the patch in a way we find better than the original patch.
 
 h3. What about pull requests?
 
-Pull requests are now handled on a daily basis and your changes will go through essential tests before it will be handled and reviewed by the OTP Team.
+Pull requests are handled on a daily basis and your changes will go through essential tests before it is handled and reviewed by the OTP Team.
 
-If you are not used to GitHub Pull Requests, please have a look at "Using Pull Requests":https://help.github.com/articles/using-pull-requests to familiarize yourself with the concept.
+Please have a look at "Using Pull Requests":https://help.github.com/articles/using-pull-requests
 
-h2. Bug-fix or new feature?
+h2. Bug fix or new feature?
 
-Before you send your patch to us, give it a proper review and consider if it is a bug-fix or a new feature. If it is a new feature, you will need to provide us further information and the process is slightly longer. 
+Before you send your patch to us, give it a proper review and consider if it is a bug fix or a new feature. If it is a new feature, you will need to provide us further information and the process is slightly longer. 
 If your patch is not a new feature you can stop reading now and skip to next point. 
 If you patch is a new feature you need to make a [[EEP Light]] in about 200 words and put this in the mail that you will send to us. <b>The time-estimation for receiving an answer of interest in this new feature is approximately one month</b>.
 
