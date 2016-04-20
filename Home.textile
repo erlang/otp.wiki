@@ -9,7 +9,11 @@ h2{clear:both}. Getting started
 * [[Installation]]
 * [[Documentation]]
 
-h2{clear:both}. Development
+h2{clear:both}. Learning Erlang/OTP
+
+* [[Online courses]]
+
+h2{clear:both}. Contributing to Erlang/OTP
 
 If you want to check the status of a patch, or view the history of merged patches you can checkout "Our development page":http://www.erlang.org/development/
 * [[Branches]]
