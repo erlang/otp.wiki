@@ -28,16 +28,18 @@ If the error seems to be in the VM, also supply information about:
 * Any dynamically loaded drivers (including OTP-supplied) that are in use when the error occurs
 * Any parameters used when starting the VM (e.g. -smpdisable +A 1024)
 * Hardware configuration (e.g. 4 core Intel i7 with 4 GB of memory)
-* If there is a core dump, debug the core and do a backtrace for each thread:<br>
-    $ gdb  /usr/local/lib/erlang/erts-5.9.1/bin/beam.smp ./core<br>
-    (gdb) info threads<br>
-    ...<br>
-    (gdb) thread 1<br>
-    (gdb) where<br>
-    ...<br>
-    (gdb) thread 2<br>
-    (gdb) where<br>
-    ...<br>
+* If there is a core dump, debug the core and do a backtrace for each thread:
+```bash
+  $ gdb  /usr/local/lib/erlang/erts-5.9.1/bin/beam.smp ./core
+  (gdb) info threads
+  ...
+  (gdb) thread 1
+  (gdb) where
+  ...
+  (gdb) thread 2
+  (gdb) where
+  ...
+```
 * Describe under which circumstances the crash occured as thoroughly as possible
 * If there is no core, but the erlang VM crashes, enable coredumps with the ulimit/limit command so that the next time the machine crashes, a core will be created.
 * If there is an erl_crash.dump file, try to analyze that with the crashdump_viewer (an erlang module included in OTP) and include at least the slogan in the report
