@@ -1,6 +1,12 @@
 h2. Introduction
 
-You can contribute to Erlang/OTP by opening a new Pull Request. See "Using Pull Requests":https://help.github.com/articles/using-pull-requests for more information about Pull Requests.
+You can contribute to Erlang/OTP by opening a new Pull Request.
+
+If your are new to git or github, the following articles may help you:
+
+* See "Using Pull Requests":https://help.github.com/articles/using-pull-requests for more information about Pull Requests.
+
+* For an introduction to forking a repository and creating branches, see <a href="http://help.github.com/forking/">Fork A Repo</a>.
 
 h2. Bug fix or new feature?
 
@@ -20,35 +26,6 @@ For quick reference, here are the relevant git commands:
 git config --global user.name "Your Name Comes Here"
 git config --global user.email you@yourdomain.example.com
 </pre>
-
-h2. Branching out
-
-To ease our daily testings, we want all patches based on the @maint@ branch. After review, you may get questioned to rebase your patch on master if we think that your new feature will end up in that branch.
-
-So, create a new branch starting from @maint@ (the maintenance branch for the current major release).
-You can do this via the following instructions (assuming you already have a github account and you are signed in):
-
-* Browse to the <a href="http://github.com/erlang/otp">Erlang/OTP git project page</a> and hit the 'fork' button to create your own fork of the repository (you only have to do this once).
-* After the 'hardcore forking action' has completed, check out a copy of your new fork via 'your' clone URL:
-<pre>git clone git@github.com:your_username/otp.git</pre>
-* cd into the newly created 'otp' directory
-* Create a remote pointing to the OTP repository.
-<pre>git remote add upstream git://github.com/erlang/otp.git</pre>
-* Create a new remote branch to hold your changes (use a descriptive name for the particular change you are making):
-<pre>git push origin origin:refs/heads/new_feature_name</pre>
-* Start tracking the new branch (this will switch you to the new branch too):
-<pre>git checkout &#45;-track -b new_feature_name origin/new_feature_name</pre>
-* Pull in all the changes from the @master@ and/or @maint@ branch on the otp remote into your new branch:
-<pre>git pull upstream master</pre>
-* Make your changes, commit them according to the guidelines and then send the OTP team a fetch request.
-* If it takes you a while to finish your changes or you need some update from a newer @master@ than you branched from, rebase your branch on @master@. After checking out your branch:
-<pre>git fetch upstream
-git rebase upstream/master</pre>... And fix any merge conflicts. Do not merge from @master@ since we want a straight chain of commits based on a fairly recent @master@.
-* If you create a patch based on someone else's patch you can do exactly that: branch from someone else's branch (that branches from a fairly recent @master@).
-
-Each branch should contain conceptually related commits (for example the implementation of a single feature), not a mixed set of random changes.
-
-See <a href="http://help.github.com/forking/">forking tips on GitHub</a>, for managing the OTP team branches as the upstreams.
 
 h2. Committing the patch
 
