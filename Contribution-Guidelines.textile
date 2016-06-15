@@ -41,29 +41,21 @@ h2. Adding a new feature
 
 * In general, language changes/extensions or major updates to Kernel and STDLIB also require an EEP (Erlang Enhancement Proposal) to be written and approved before they can be included in OTP.
 
-h2. Committing the patch
+h2. Before you submit your pull request
 
-* Make separate commits for separate changes. If you cannot describe what the commit does in one sentence, it is probably a mix of changes and should be separated into several commits.
+* Make sure existing test cases do not fail. You don't need to run all tests (that would take many hours), but you should at least run the tests for the application you have changed. See "Running tests":https://github.com/erlang/otp/wiki/Running-tests.
 
-* To make it possible to use the powerful @git bisect@ command, make sure that each commit can be compiled and that it works.
+* Make sure that your branch contains clean commits:
+** Follow the guidelines for [[Writing good commit messages]].
+** Make separate commits for separate changes. If you cannot describe what the commit does in one sentence, it is probably a mix of changes and should be separated into several commits.
+** Don't merge @maint@ or @master@ into your branch. Use @git rebase@ if you need to resolve merge conflicts or include the latest changes.
+** To make it possible to use the powerful @git bisect@ command, make sure that each commit can be compiled and that it works.
+** Check for unnecessary whitespace before committing with @git diff --check@.
 
-* Follow the guidelines for [[Writing good commit messages]].
-
-* Do not commit commented-out code or files that are no longer needed.
-
-* Check for unnecessary whitespace before committing with @git diff --check@.
-
-h2. Making a patch OTP-compliant
-
-The following steps are not necessary if you only want feedback on a proposed change, but are ultimately necessary if you want it to be included in OTP.
-
-* Make sure existing test cases do not fail.
-
-* Make sure the patch builds and works on all major platforms (many patches we receive work on Linux but not on Windows).
-
-* Make sure your changes follow the coding and indentation style of the code surrounding your changes. (At some point in the future, there will be a style guide, either included in the documentation or on some web site, but it is not ready yet.)
-
-* In most code (Erlang and C), indentation is 4 steps using tabs and spaces. *Tabs are always 8 steps.* (If you use Emacs, use Erlang-mode, and add @(setq c-basic-offset 4)@ to @.emacs@ to get C code correctly indented.)
+* Check your coding style:
+** Make sure your changes follow the coding and indentation style of the code surrounding your changes.
+** Do not commit commented-out code or files that are no longer needed. Remove the code or the files.
+** In most code (Erlang and C), indentation is 4 steps. Indentation using only spaces is preferred. If indent using a combination of space and tabs, remember that *tabs are always 8 steps.* (If you use Emacs, use Erlang-mode, and add @(setq c-basic-offset 4)@ to @.emacs@ to get C code correctly indented.)
 
 h2. Receiving your patch
 
