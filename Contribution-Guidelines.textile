@@ -1,6 +1,6 @@
 h2. Introduction
 
-You can contribute to Erlang/OTP by opening a new Pull Request.
+You can contribute to Erlang/OTP by opening a Pull Request.
 
 If your are new to git or github, the following articles may help you:
 
