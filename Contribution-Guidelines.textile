@@ -8,6 +8,8 @@ If your are new to git or github, the following articles may help you:
 
 * See <a href="http://help.github.com/forking/">Fork A Repo</a> for an introduction to forking a repository and creating branches.
 
+* See "Refining patches using git":https://github.com/erlang/otp/wiki/Refining-patches-using-git for an introduction to cleaning up git branches.
+
 h2. Setting up user information
 
 Please have git setup with consistent user information before sending a patch. Preferably with your real name and a working email address.
