@@ -6,7 +6,7 @@ If your are new to git or github, the following articles may help you:
 
 * See "Using Pull Requests":https://help.github.com/articles/using-pull-requests for more information about Pull Requests.
 
-* For an introduction to forking a repository and creating branches, see <a href="http://help.github.com/forking/">Fork A Repo</a>.
+* See <a href="http://help.github.com/forking/">Fork A Repo</a> for an introduction to forking a repository and creating branches.
 
 h2. Bug fix or new feature?
 
