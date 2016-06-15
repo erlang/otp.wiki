@@ -57,4 +57,4 @@ h2. Before you submit your pull request
 * Check your coding style:
 ** Make sure your changes follow the coding and indentation style of the code surrounding your changes.
 ** Do not commit commented-out code or files that are no longer needed. Remove the code or the files.
-** In most code (Erlang and C), indentation is 4 steps. Indentation using only spaces is preferred. If indent using a combination of space and tabs, remember that *tabs are always 8 steps.* (If you use Emacs, use Erlang-mode, and add @(setq c-basic-offset 4)@ to @.emacs@ to get C code correctly indented.)
+** In most code (Erlang and C), indentation is 4 steps. Indentation using only spaces is preferred. If you indent using a combination of space and tabs, remember that *tabs are always 8 steps.* (If you use Emacs, use Erlang-mode, and add @(setq c-basic-offset 4)@ to @.emacs@ to get C code correctly indented.)
