@@ -1,4 +1,4 @@
-If your patch is a new feature, you need to write an EEP Light describing the feature with about 200 - 300 words and attach this in the mail you are sending to us. You need to include answers to three questions:
+If your patch is a new feature, you need to write an EEP Light describing the feature with about 200 - 300 words and include that in a commit message or pull request. You need to include answers to three questions:
 
 ### Why do we need this new feature?
 
