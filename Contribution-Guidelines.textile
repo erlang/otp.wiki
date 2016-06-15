@@ -43,7 +43,7 @@ h2. Adding a new feature
 
 h2. Before you submit your pull request
 
-* Make sure existing test cases don't fail. It is no necessary to run all tests (that would take many hours), but you should at least run the tests for the application you have changed. See "Running tests":https://github.com/erlang/otp/wiki/Running-tests.
+* Make sure existing test cases don't fail. It is not necessary to run all tests (that would take many hours), but you should at least run the tests for the application you have changed. See "Running tests":https://github.com/erlang/otp/wiki/Running-tests.
 
 * Make sure that your branch contains clean commits:
 ** Follow the guidelines for [[Writing good commit messages]].
