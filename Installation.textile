@@ -21,7 +21,7 @@ bc. aptitude install libssl-dev
 
 For building Erlang/OTP with wxWidgets:
 
-bc. aptitude install libwxgtk2.8-dev libgl1-mesa-dev libglu1-mesa-dev libpng3
+bc. aptitude install libwxgtk3.0-dev libglu-dev
 
 For building Erlang/OTP with jinterface:
 
