@@ -1,3 +1,3 @@
 this page is deprecated, please take a look at the "OTP Installation Guide":http://erlang.org/doc/installation_guide/INSTALL.html.
 
-Patched instructions for [[Win Visual Studio-2017]]
+Patched instructions for "Windows Visual Studio-2017":https://github.com/erlang/otp/pull/1447/files
