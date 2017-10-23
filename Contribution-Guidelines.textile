@@ -23,6 +23,7 @@ git config --global user.email you@yourdomain.example.com
 
 h2. Fixing a bug
 
+* We only accept pull requests based on the @maint@ or @master@ branches.
 * In most cases, pull requests for bug fixes should be based on the @maint@ branch. There are exceptions, for example corrections to bugs that have been introduced in the @master@ branch.
 
 * Write a test case *before* fixing the bug (so that you will know that the test case catches the bug). For applications without a test suite in the git repository, it would be appreciated if you provide a small code sample in the commit message or email a module that will provoke the failure.
