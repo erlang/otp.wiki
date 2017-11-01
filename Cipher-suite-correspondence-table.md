@@ -1,13 +1,5 @@
 OpenSSL | IANA | Erlang
 ------- | ---- | ------
-TLS_NULL_WITH_NULL_NULL | TLS_RSA_WITH_NULL_MD5 | `{null, null, null, null}`
-TLS_RSA_WITH_NULL_SHA | TLS_RSA_EXPORT_WITH_RC4_40_MD5 | `{rsa, null, sha, default_prf}`<br>`{rsa, null, sha, default_prf}`<br>`{rsa, null, sha, sha256}`
-TLS_RSA_WITH_RC4_128_MD5 | TLS_RSA_WITH_RC4_128_SHA | `{rsa, rc4_128, md5, default_prf}`
-TLS_RSA_WITH_3DES_EDE_CBC_SHA | TLS_DH_DSS_EXPORT_WITH_DES40_CBC_SHA | `{rsa, '3des_ede_cbc', sha, default_prf}`
-TLS_DHE_DSS_WITH_DES_CBC_SHA | TLS_DHE_DSS_WITH_3DES_EDE_CBC_SHA | `{dhe_dss, des_cbc, sha, default_prf}`
-TLS_DHE_RSA_WITH_3DES_EDE_CBC_SHA | TLS_DH_anon_EXPORT_WITH_RC4_40_MD5 | `{dhe_rsa, '3des_ede_cbc', sha, default_prf}`
-TLS_DH_anon_WITH_RC4_128_MD5 | TLS_DH_anon_EXPORT_WITH_DES40_CBC_SHA | `{dh_anon, rc4_128, md5, default_prf}`
-TLS_DH_anon_WITH_DES_CBC_SHA | TLS_DH_anon_WITH_3DES_EDE_CBC_SHA | `{dh_anon, des_cbc, sha, default_prf}`
 TLS_PSK_WITH_NULL_SHA | PSK-NULL-SHA | `{psk, null, sha, default_prf}`
 TLS_DHE_PSK_WITH_NULL_SHA | DHE-PSK-NULL-SHA | `{dhe_psk, null, sha, default_prf}`
 TLS_RSA_PSK_WITH_NULL_SHA | RSA-PSK-NULL-SHA | `{rsa_psk, null, sha, default_prf}`
@@ -69,7 +61,6 @@ TLS_RSA_PSK_WITH_AES_128_CBC_SHA256 | RSA-PSK-AES128-CBC-SHA256 | `{rsa_psk, aes
 TLS_RSA_PSK_WITH_AES_256_CBC_SHA384 | RSA-PSK-AES256-CBC-SHA384 | `{rsa_psk, aes_256_cbc, sha384, default_prf}`
 TLS_RSA_PSK_WITH_NULL_SHA256 | RSA-PSK-NULL-SHA256 | `{rsa_psk, null, sha256, default_prf}`
 TLS_RSA_PSK_WITH_NULL_SHA384 | RSA-PSK-NULL-SHA384 | `{rsa_psk, null, sha384, default_prf}`
-TLS_EMPTY_RENEGOTIATION_INFO_SCSV | TLS_FALLBACK_SCSV | `{null, null, null, null}`
 TLS_ECDH_ECDSA_WITH_NULL_SHA | ECDH-ECDSA-NULL-SHA | `{ecdh_ecdsa, null, sha, default_prf}`
 TLS_ECDH_ECDSA_WITH_RC4_128_SHA | ECDH-ECDSA-RC4-SHA | `{ecdh_ecdsa, rc4_128, sha, default_prf}`
 TLS_ECDH_ECDSA_WITH_3DES_EDE_CBC_SHA | ECDH-ECDSA-DES-CBC3-SHA | `{ecdh_ecdsa, '3des_ede_cbc', sha, default_prf}`
@@ -130,6 +121,4 @@ TLS_ECDHE_PSK_WITH_NULL_SHA256 | ECDHE-PSK-NULL-SHA256 | `{ecdhe_psk, null, sha2
 TLS_ECDHE_PSK_WITH_NULL_SHA384 | ECDHE-PSK-NULL-SHA384 | `{ecdhe_psk, null, sha384, default_prf}`
 TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 | ECDHE-RSA-CHACHA20-POLY1305 | `{ecdhe_rsa, chacha20_poly1305, null, sha256}`
 TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256 | ECDHE-ECDSA-CHACHA20-POLY1305 | `{ecdhe_ecdsa, chacha20_poly1305, null, sha256}`
-TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256 | DHE-RSA-CHACHA20-POLY1305 | `{dhe_rsa, chacha20_poly1305, null, sha256}.`
-TLS_ECDHE_PSK_WITH_AES_128_GCM_SHA256 | TLS_ECDHE_PSK_WITH_AES_256_GCM_SHA384 | `{ecdhe_psk, aes_128_gcm, null, sha256}`
-TLS_ECDHE_PSK_WITH_AES_128_CCM_8_SHA256 | TLS_ECDHE_PSK_WITH_AES_128_CCM_SHA256 | `{ecdhe_psk, aes_128_ccm, null, sha256}`
+TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256 | DHE-RSA-CHACHA20-POLY1305 | `{dhe_rsa, chacha20_poly1305, null, sha256}`
