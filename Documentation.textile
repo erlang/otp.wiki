@@ -39,3 +39,10 @@ bc. cd $ERL_TOP/lib/<application>
 make release_docs
 
 This will generate the application's documentation in three formats: UNIX-style man-page format, HTML, and PDF for the corresponding chapter in the Erlang/OTP Reference manual.
+
+h2{clear:both}. Viewing the documentation (HTML)
+
+The HTML documentation can be viewed by opening @index.html@ in your browser:
+
+bc. cd $ERL_TOP
+cd release/`erts/autoconf/config.guess`/doc/
