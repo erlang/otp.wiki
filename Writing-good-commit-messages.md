@@ -8,7 +8,7 @@ Good commit messages serve at least three important purposes:
 
 Structure your commit message like this:
 
-From: [[http://git-scm.com/book/ch5-2.html]]
+From: [[https://git-scm.com/book/ch5-2.html]]
 
 > ```
 > Short (50 chars or less) summary of changes
@@ -46,4 +46,4 @@ References
 ----------
 The following blog post has a nice discussion of commit messages:
 
-"On commit messages":http://who-t.blogspot.com/2009/12/on-commit-messages.html
+"On commit messages":https://who-t.blogspot.com/2009/12/on-commit-messages.html
