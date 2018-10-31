@@ -47,3 +47,7 @@ References
 The following blog post has a nice discussion of commit messages:
 
 "On commit messages":https://who-t.blogspot.com/2009/12/on-commit-messages.html
+
+Tim Pope of Vim plugin infamy on commit messages:
+
+"A Note About Git Commit Messages":https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
