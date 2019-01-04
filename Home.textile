@@ -13,7 +13,6 @@ h2{clear:both}. Learning Erlang/OTP
 
 h2{clear:both}. Contributing to Erlang/OTP
 
-If you want to check the status of a patch, or view the history of merged patches you can checkout "Our development page":http://www.erlang.org/development/
 * [[Branches]]
 * [[Running tests]]
 * "Contribution Guidelines":https://github.com/erlang/otp/blob/master/CONTRIBUTING.md
