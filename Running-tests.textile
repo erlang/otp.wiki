@@ -14,7 +14,10 @@ setenv PATH $ERL_TOP/bin:$PATH
 Then build the tests like this
 
 <pre>
-./otp_build setup -a --prefix=$PWD/tests_install && ./otp_build release && make install && ./otp_build tests
+./otp_build setup -a --prefix=$PWD/tests_install
+make install
+./otp_build tests
+export PATH=$PWD/tests_install/bin:$PATH
 </pre>
 The release is installed for tests that require an installed release to execute successfully (e.g., the reltool application tests).  If you encounter an error due to problematic entries in ERL_LIBS, unset ERL_LIBS and re-run the failed ./otp_build call:
 
