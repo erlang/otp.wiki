@@ -10,7 +10,7 @@ The master branch will also include everything that is currently in the @maint@ 
 
 h2. maint
 
-The @maint@ branch is used for the upcoming minor @OTP-XX.Y@ releases. We only merge tested changes to the @maint@ branch (and simple changes that are obviously correct). You can safely base branches on the @maint@ branch. It will not be rewound. Typically, everything in the maintenance branch will be included in the next release.
+@maint@ is a maintenance branch used for the upcoming minor @OTP-XX.Y@ releases. We only merge tested changes to the @maint@ branch (and simple changes that are obviously correct). You can safely base branches on the @maint@ branch. It will not be rewound. Typically, everything in the maintenance branch will be included in the next release.
 The maintenance branch should not include any new features, the focus of this branch is bug fixes and improvements.
 
 h3. maint-X
