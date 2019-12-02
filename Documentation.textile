@@ -28,7 +28,7 @@ To build the complete documentation for all applications, build it from the top:
 
 bc. make release_docs
 
-If only you want to build the documentation only for a specific application, you must build @erl_docgen@ first. Enter the @erl_docgen@ directory and generate the necessary files:
+If you want to build the documentation only for a specific application, you must build @erl_docgen@ first. Enter the @erl_docgen@ directory and generate the necessary files:
 
 bc. cd $ERL_TOP/lib/erl_docgen
 make release_docs
