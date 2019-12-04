@@ -5,10 +5,6 @@ The environment should be set up in the usual way for building Erlang/OTP.  Set 
 bc. cd <your-otp-build-directory>
 export ERL_TOP=`pwd`
 
-Also, set a destination path for the documentation:
-
-bc. export TESTROOT=<path>
-
 The repository does not contain a generated @configure@ file.  It must be generated as follows
 
 bc. ./otp_build autoconf
@@ -44,5 +40,4 @@ h2{clear:both}. Viewing the documentation (HTML)
 
 The HTML documentation can be viewed by opening @index.html@ in your browser:
 
-bc. cd $TESTROOT/doc
-
+bc. cd $ERL_TOP/release/`erts/autoconf/config.guess`/doc/
