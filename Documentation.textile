@@ -40,4 +40,4 @@ h2{clear:both}. Viewing the documentation (HTML)
 
 The HTML documentation can be viewed by opening @index.html@ in your browser:
 
-bc. cd $ERL_TOP/release/`erts/autoconf/config.guess`/doc/
+bc. cd $ERL_TOP/release/`$ERL_TOP/erts/autoconf/config.guess`/doc/
