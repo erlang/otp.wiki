@@ -8,7 +8,7 @@ Amend will not create a new commit on top of HEAD, but instead open the last com
 
 h3. Select chunks to add to index
 
-Use @git add -p@ to interactively choose hunks of patch between the index and the work tree and add them to the index. This gives the user a chance to review the difference before adding modified contents to the index.
+Interactively choose hunks of patch between the index and the work tree and add them to the index. This gives the user a chance to review the difference before adding modified contents to the index.
 
 This effectively runs @git add --interactive@, but bypasses the initial command menu and directly jumps to the patch subcommand. See “Interactive mode” for details.
 
