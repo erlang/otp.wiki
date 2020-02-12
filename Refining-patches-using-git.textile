@@ -8,7 +8,7 @@ Amend will not create a new commit on top of HEAD, but instead open the last com
 
 h3. Select chunks to add to index
 
-Interactively choose hunks of patch between the index and the work tree and add them to the index. This gives the user a chance to review the difference before adding modified contents to the index.
+Use @git add -p@ to interactively choose hunks of patch between the index and the work tree and add them to the index. This gives the user a chance to review the difference before adding modified contents to the index.
 
 This effectively runs @git add --interactive@, but bypasses the initial command menu and directly jumps to the patch subcommand. See “Interactive mode” for details.
 
@@ -26,7 +26,7 @@ See "interactive mode":http://www.kernel.org/pub/software/scm/git/docs/git-rebas
 
 h3. Pushing an amended or rebased branch
 
-By default, @git push@ will refuse to push a branch that have been amended or rebased, because in general rewriting history will cause problems for anyone that has fetched the original version of the branch and you will lose the previous history of the branch.
+By default, @git push@ will refuse to push a branch that has been amended or rebased, because in general rewriting history will cause problems for anyone that has fetched the original version of the branch and you will lose the previous history of the branch.
 
 When refining patches, however, rewriting history is fine. No one is supposed to base any work on a topic branch before it has been merged to the development branch. To force @git push@ to push anyway, use the @-f@ option:
 
