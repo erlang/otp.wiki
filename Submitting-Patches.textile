@@ -1,1 +1,1 @@
-This page has been moved to [[Contribution-Guidelines]].
+This page has been moved to "CONTRIBUTING":https://github.com/erlang/otp/blob/master/CONTRIBUTING.md .
