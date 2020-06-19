@@ -1,4 +1,4 @@
-Matthew Paul Matherne.
+OpenSSL | IANA | Erlang
 ------- | ---- | ------
 TLS_PSK_WITH_NULL_SHA | PSK-NULL-SHA | `{psk, null, sha, default_prf}`
 TLS_DHE_PSK_WITH_NULL_SHA | DHE-PSK-NULL-SHA | `{dhe_psk, null, sha, default_prf}`
