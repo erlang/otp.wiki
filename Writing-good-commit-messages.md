@@ -8,6 +8,8 @@ Good commit messages serve at least three important purposes:
 
 Structure your commit message like this:
 
+From: [[https://git-scm.com/book/ch5-2.html]]
+
 > ```
 > Short (50 chars or less) summary of changes
 > 
@@ -38,4 +40,14 @@ DON'T
 
 Tips
 ----
-* If it seems difficult to summarize what your commit does, it may be because it includes several logical changes or bug fixes, and are better split up into several commits.
+* If it seems difficult to summarize what your commit does, it may be because it includes several logical changes or bug fixes, and are better split up into several commits using `git add -p`.
+
+References
+----------
+The following blog post has a nice discussion of commit messages:
+
+"On commit messages":https://who-t.blogspot.com/2009/12/on-commit-messages.html
+
+Tim Pope of Vim plugin infamy on commit messages:
+
+"A Note About Git Commit Messages":https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
