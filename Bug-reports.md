@@ -61,18 +61,4 @@ The compressed tar file, which is probably quite large, can be delivered to OTP 
 
 You will probably have one single OTP developer to communicate with now, so send any information to her/him directly. Also, it may be a good idea to request a public gpg encryption key to use on any login information you would like to send to the developer. 
 
-The core and binaries can be fetched by OTP from either your FTP/Website, from your dropbox (in which case you could share it only to the developer at OTP) or by sending it through streamfile.
-
-### Sending files through streamfile
-Go to [Erlang/OTP at streamfile](https://www.streamfile.com/c/erlang), then fill in the following data:
-* As Branch, select "Support"
-* As Recipients/Email, select "Erlang-support"
-* Click "Advanced (optional)"
- + As additional message, fill in "eid12468139519"
- + Fill in your real name
- + Fill in a valid email address
-* Select the file using the "Choose file" button
-
-But only do this if someone at OTP has asked for the file, do never send corefiles or other large files if not requested to.
-
-Also send an email to the developer informing her/him that you've submitted the file to streamfile.
+The core and binaries can be fetched by OTP from either your FTP/Website, from your dropbox (in which case you could share it only to the developer at OTP) or any other service you may have available.
