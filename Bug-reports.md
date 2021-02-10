@@ -6,12 +6,12 @@ The better the problem is isolated and the smaller the test program (or test cas
 
 When you have a sufficiently small program or example that shows the bug, please create an [issue on GitHub](https://github.com/erlang/otp/issues) to report the bug.
 
-When you submit a pull request on GitHub, mention the issue ID (e.g. "#1234") in the post text of the pull request.
+When you submit a pull request on GitHub, mention the issue ID (e.g. `#1234`) in the post text of the pull request.
 
 **Please include the following information**:
 
 * OTP version (e.g. `OTP-23.2`)
-* Configure flags when building (e.g. ./configure --enable-shared-zlib)
+* Configure flags when building (e.g. `./configure --enable-shared-zlib`)
 * Application versions if different than the main distribution
 * Any source patches that may be relevant
 * Operating system/distribution
