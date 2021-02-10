@@ -4,14 +4,14 @@ The by far fastest way to handle a bug is of course to fix it and submit a patch
 
 The better the problem is isolated and the smaller the test program (or test case) that shows the bug is, the faster it can be fixed. If at all possible, try to write a small program that provokes the bug.
 
-When you have a sufficiently small program or example that shows the bug, go to the **JIRA Issue Tracker** at [bugs.erlang.org](http://bugs.erlang.org) to report the bug.
+When you have a sufficiently small program or example that shows the bug, please create an [issue on GitHub](https://github.com/erlang/otp/issues) to report the bug.
 
-When you submit a pull request on Github, mention the issue ID (e.g. "ERL-1") in the title of the pull request, or the commit message, to make it visible on JIRA.
+When you submit a pull request on GitHub, mention the issue ID (e.g. "#1234") in the post text of the pull request.
 
 **Please include the following information**:
 
-* OTP version (e.g. R15B01)
-* Configure flags when building (e.g. ./configure --enable-halfword-emulator --enable-shared-zlib)
+* OTP version (e.g. `OTP-23.2`)
+* Configure flags when building (e.g. ./configure --enable-shared-zlib)
 * Application versions if different than the main distribution
 * Any source patches that may be relevant
 * Operating system/distribution
@@ -26,7 +26,7 @@ In these cases it may be very hard to create a small program that shows the erro
 If the error seems to be in the VM, also supply information about:
 * Any NIF modules (including OTP-supplied modules) that are loaded when the error occurs
 * Any dynamically loaded drivers (including OTP-supplied) that are in use when the error occurs
-* Any parameters used when starting the VM (e.g. -smpdisable +A 1024)
+* Any parameters used when starting the VM (e.g. `+SDio 1024`)
 * Hardware configuration (e.g. 4 core Intel i7 with 4 GB of memory)
 * If there is a core dump, debug the core and do a backtrace for each thread:
 ```bash
