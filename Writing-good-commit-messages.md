@@ -1,4 +1,3 @@
-This is was just a thought in trying to manifest security in a broad sense
 =======
 Good commit messages serve at least three important purposes:
 
