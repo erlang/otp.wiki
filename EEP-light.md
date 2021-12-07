@@ -4,7 +4,7 @@ If your patch is a new feature, you need to write an EEP Light describing the fe
 
 * _What problem is my feature solving?_
 
-### Risks or uncertain artifacts?
+### Risks or uncertainties?
 
 * _Describe known incompatibilities._
 
