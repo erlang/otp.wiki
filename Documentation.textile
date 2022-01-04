@@ -1,4 +1,18 @@
-h2{clear:both}. Setting up the Environment 
+h2{clear:both}. Online documentation
+
+You can always view the documentation of the latest release at ["erlang.org/doc":https://www.erlang.org/doc]
+
+If you want to view the documentation for older releases they are available through the download page for each release, for example, you can reach the Erlang/OTP 17 documentation on the ["Erlang/OTP 17 Download":https://www.erlang.org/downloads/17] page.
+
+Even older releases can be found in the ["Erlang documentation archive":https://www.erlang.org/documentation].
+
+h2{clear:both}. Local documentation
+
+The documentation for each Erlang/OTP version can be downloaded from the release on github. For example, you can download the Erlang/OTP 23.3.4.10 documentation ["here":https://github.com/erlang/otp/releases/tag/OTP-23.3.4.10].
+
+If you want to build the documentation locally you need to follow the following steps
+
+h3{clear:both}. Setting up the Environment 
 
 The environment should be set up in the usual way for building Erlang/OTP.  Set the @ERL_TOP@ environment variable:
 
@@ -18,7 +32,7 @@ If you are building for release into your own local directory, you'll need to is
 
 bc. ./configure --prefix=<localdir>
 
-h2{clear:both}. Building the documentation 
+h3{clear:both}. Building the documentation 
 
 To build the complete documentation for all applications, build it from the top:
 
@@ -36,7 +50,7 @@ make release_docs
 
 This will generate the application's documentation in three formats: UNIX-style man-page format, HTML, and PDF for the corresponding chapter in the Erlang/OTP Reference manual.
 
-h2{clear:both}. Viewing the documentation (HTML)
+h3{clear:both}. Viewing the documentation (HTML)
 
 The HTML documentation can be viewed by opening @index.html@ in your browser:
 
