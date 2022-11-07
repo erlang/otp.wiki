@@ -19,11 +19,7 @@ The environment should be set up in the usual way for building Erlang/OTP.  Set 
 bc. cd <your-otp-build-directory>
 export ERL_TOP=`pwd`
 
-The repository does not contain a generated @configure@ file.  It must be generated as follows
-
-bc. ./otp_build autoconf
-
-before @configure@ can be run. When the @configure@ files have been generated, you can build in the usual way as described in the README file. Briefly:
+Build in the usual way as described in the README file. Briefly:
 
 bc. ./configure
 make
