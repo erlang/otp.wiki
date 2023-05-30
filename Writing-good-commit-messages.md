@@ -44,12 +44,9 @@ Tips
 ----
 * If it seems difficult to summarize what your commit does, it may be because it includes several logical changes or bug fixes, and are better split up into several commits using `git add -p`.
 
-References
-----------
-The following blog post has a nice discussion of commit messages:
+Further Reading
+---------------
 
-"On commit messages":https://who-t.blogspot.com/2009/12/on-commit-messages.html
+* [On commit messages](https://who-t.blogspot.com/2009/12/on-commit-messages.html)
 
-Tim Pope of Vim plugin infamy on commit messages:
-
-"A Note About Git Commit Messages":https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+* [A Note About Git Commit Messages](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
