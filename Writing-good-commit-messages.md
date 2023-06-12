@@ -32,12 +32,14 @@ From: [[https://git-scm.com/book/ch5-2.html]]
 
 DO
 --
-* Write the summary line and description of what you have done in the imperative mood, that is as if you were commanding someone. Start the line with "Fix", "Add", "Change" instead of "Fixed", "Added", "Changed".
+* Start the summary line with the OTP application that has been changed, for example `erts: ...` for changes in the runtime system or `ssl: ...` for changes in SSL.
+* Write the summary line and description of what you have done in the imperative mood, that is as if you were commanding someone. Start the summary with "Fix", "Add", "Change" instead of "Fixed", "Added", "Changed".
 * Always leave the second line blank.
 * Line break the commit message (to make the commit message readable without having to scroll horizontally in `gitk`).
 
 DON'T
 -----
+* Don't start the summary line with conventions from other projects, for example `fix:`, `feat:` or `ft:`.
 * Don't end the summary line with a period - it's a title and titles don't end with a period.
 
 Tips
